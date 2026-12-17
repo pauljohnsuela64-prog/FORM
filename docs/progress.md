@@ -13,3 +13,6 @@ Pending review per acceptance.md. Future inputs include cleared photography and 
 
 ## Phase 01 | 2026-12-17 | Awaiting selection
 Phase 00 owner acceptance confirmed. Local HEAD and remote main matched da65a34. Three disposable prototypes and local assets prepared on feat/form-phase-01. Chrome passed layout checks across four widths, keyboard activation, rapid changes and reduced motion. See [review evidence and manual checks](phase-01.md). No production application or Phase 02 work. Await owner selection.
+
+## Phase 02 | 2026-12-17 | Manual acceptance pending
+Phase 01 Hybrid D accepted and merged at 4254e2e. Clean main, origin/main and live remote matched before branching. Phase 02 foundation on feat/form-phase-02 is uncommitted. Local npm ci and npm run check passed. See [evidence](phase-02.md). Remote CI pending. Owner acceptance and publication required before Phase 03.

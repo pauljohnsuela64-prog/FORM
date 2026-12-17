@@ -19,3 +19,11 @@ Target [WCAG 2.2 AA](https://www.w3.org/TR/WCAG22/). Test 320, 375, 768, 1024 an
 - Check headings, landmarks, image descriptions, decorative empty alt, accessible names, filter announcements and errors with NVDA and VoiceOver. Verify 4.5:1 text, 3:1 large text and UI contrast. Never rely on color alone.
 - Repeat with reduced motion, disabled JS and slow images. Check native links and static alternatives. Run automated accessibility scans alongside manual testing.
 - Test content validation, filter state and draft formatting with fixtures. Smoke test production deep links and a complete browse-to-inquiry path. Run three cold Lighthouse mobile trials per template, report median LCP and CLS, inspect interaction traces and compare bytes against architecture. Record device, throttle settings, failures and retests.
+
+## Phase 02 manual gate
+- [ ] Run npm ci and npm run check with Node 24 and Chrome. Verify all nine tests and size checks.
+- [ ] Run npm run dev. Review / and /projects/house-of-light/ at 320, 375, 768 and 1440px. Check Hybrid D crops, fonts, disclosures and footer.
+- [ ] Use keyboard skip link, Menu, Escape and all six links. Check focus return, active page and unfinished labels.
+- [ ] Check browser zoom, OS reduced motion and direct sample route with JavaScript disabled.
+- [ ] Confirm original review/index.html still works and no cinematic sequence is included.
+- [ ] Record owner acceptance. Verify separate authorized publication before Phase 03.

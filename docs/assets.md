@@ -9,3 +9,6 @@ Free local Latin 400 normal WOFF2 files from Fontsource via jsDelivr. SIL Open F
 - [dm-sans](https://cdn.jsdelivr.net/npm/@fontsource/dm-sans@5/files/dm-sans-latin-400-normal.woff2) · [license](../review/assets/dm-sans.txt)
 - [instrument-serif](https://cdn.jsdelivr.net/npm/@fontsource/instrument-serif@5/files/instrument-serif-latin-400-normal.woff2) · [license](../review/assets/instrument-serif.txt)
 - Original inline SVG diagram in study.html. Fictional arrangement for orientation only.
+
+## Phase 02
+The build copies 0-720.webp and 0-1600.webp for the fictional facade sample, both WOFF2 files and both license texts unchanged from review/assets into dist/assets. Credit nad Assa in the figure. No new photography. Recheck visible address and rights before public deployment.
