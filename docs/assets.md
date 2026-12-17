@@ -1,0 +1,11 @@
+# Review asset register · 2026-12-17
+Files under review/assets. Individual listings marked free under the [Unsplash License](https://unsplash.com/license). Reference use only for this study. Each source delivered as WebP at 720 and 1600px via the image CDN, quality 78 except 1600px timber at 68. CSS crops only. No ownership, shared location or studio authorship implied. Recheck releases, addresses and property details before public use.
+
+- 0-*.webp · [nad Assa — exterior](https://unsplash.com/photos/modern-house-with-concrete-facade-olIi_yUXHW8) · [CDN source](https://images.unsplash.com/photo-1790213680570-79cb3f02d4d2)
+- 4-*.webp · [EZcurtain Life — interior](https://unsplash.com/photos/cozy-living-room-with-neutral-tones-and-natural-light-srzKmNLovaQ) · [CDN source](https://images.unsplash.com/photo-1754613389158-3b13a051a81a)
+- 3-*.webp · [Ryunosuke Kikuno — timber](https://unsplash.com/photos/a-room-with-wooden-walls-and-a-concrete-floor-5MYtqTJh5Nc) · [CDN source](https://images.unsplash.com/photo-1632378207821-81b303eba993)
+
+Free local Latin 400 normal WOFF2 files from Fontsource via jsDelivr. SIL Open Font License 1.1 texts retained beside each. No font changes.
+- [dm-sans](https://cdn.jsdelivr.net/npm/@fontsource/dm-sans@5/files/dm-sans-latin-400-normal.woff2) · [license](../review/assets/dm-sans.txt)
+- [instrument-serif](https://cdn.jsdelivr.net/npm/@fontsource/instrument-serif@5/files/instrument-serif-latin-400-normal.woff2) · [license](../review/assets/instrument-serif.txt)
+- Original inline SVG diagram in study.html. Fictional arrangement for orientation only.

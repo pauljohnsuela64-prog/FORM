@@ -1,12 +1,12 @@
 ## Updated
-- 2026-12-17 | FORM main | no commits
+- 2026-12-17 | feat/form-phase-01 | da65a34 base, Phase 01 uncommitted
 ## Objective
-- Phase 00 only. Plan an accessible, zero-budget architectural portfolio.
+- Owner selection among three editorial directions. Stop before Phase 02.
 ## Completed and verified
-- Separate C:/FORM root registered with PolPol as form. Project plan found the brief. Planning docs prepared.
+- Phase 00 accepted in source and da65a34 matched remote main. Local review/index.html offers Folio, Cinema and Atlas with facade, interior and detail. Chrome checked 1440/768/375/320, keyboard, rapid changes and reduced motion.
 ## Current state / blockers
-- Awaiting manual acceptance. No app or build. Asset rights, studio facts and email recipient pending for later phases.
+- No direction selected. Provisional studio and unrelated licensed reference images. No production build. Device, assistive technology and performance validation pending.
 ## Next action
-- Review docs/acceptance.md. Only after approval compare two visual directions in Phase 01.
+- Follow docs/phase-01.md owner checks. Record selection and manual acceptance before any separately authorized Phase 02 work.
 ## Relevant files or references
-- C:/FORM/AGENTS.md, GLOSSARY.md and docs/{progress,roadmap,research,architecture,acceptance}.md
+- C:/FORM/review/index.html, docs/phase-01.md, docs/assets.md, docs/roadmap.md, docs/progress.md

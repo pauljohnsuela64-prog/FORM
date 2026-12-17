@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FORM — Direction review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#353532;display:grid;grid-template-rows:1fr auto;height:100dvh;font:14px Arial;color:white}
+iframe{border:0;width:100%;height:100%;margin:auto;min-height:0;background:#f6f4ef}
+body.phone iframe{max-width:375px;max-height:812px}
+nav{background:#171716;display:flex;gap:8px;align-items:center;justify-content:center;padding:10px;flex-wrap:wrap}
+button{cursor:pointer;background:none;color:white;border:1px solid #777;border-radius:4px;min-height:44px;padding:0 16px}
+[aria-pressed=true]{color:black;background:#f6f4ef}button:focus-visible{outline:2px solid #ffc579;outline-offset:2px}
+span{margin:0 14px;font-size:11px;letter-spacing:.12em}
+@media(max-width:700px){span,#phone{display:none}button{flex:1;padding:0 4px;font-size:12px}nav{gap:5px;padding:6px}}
+</style>
+<iframe title="FORM interactive visual study" src="study.html"></iframe>
+<nav aria-label="Review tools"><span>FORM / 01</span>
+<button data-id="a">A · Folio</button><button data-id="b">B · Cinema</button><button data-id="c">C · Atlas</button>
+<button id="phone" aria-pressed="false">375 px</button><button id="still" aria-pressed="false">Reduce motion</button></nav>
+<script>
+const frame=document.querySelector('iframe'), url=new URL(location.href)
+const variants=[...document.querySelectorAll('[data-id]')]
+let variant=['a','b','c'].includes(url.searchParams.get('variant'))?url.searchParams.get('variant'):'a'
+function sync(){
+ variants.forEach(b=>b.setAttribute('aria-pressed',b.dataset.id===variant))
+ frame.contentWindow.postMessage({variant,still:still.getAttribute('aria-pressed')==='true'},'*')
+}
+frame.onload=sync
+variants.forEach(b=>b.onclick=()=>{
+ variant=b.dataset.id
+ url.searchParams.set('variant',variant)
+ try{history.replaceState(null,'',url)}catch{}
+ sync()
+})
+phone.onclick=()=>phone.setAttribute('aria-pressed',document.body.classList.toggle('phone'))
+still.onclick=()=>{still.setAttribute('aria-pressed',still.getAttribute('aria-pressed')!=='true');sync()}
+sync()
+</script></html>

@@ -4,7 +4,7 @@ Each phase requires recorded evidence and manual acceptance before advancing. Ap
 | Phase | Scope | Exit evidence |
 |---|---|---|
 | 00 | Initialization, research and planning | Separate root, routed brief and restored handoff match. Review decisions and gates. |
-| 01 | Visual direction and design system | Compare two directions at 375 and 1440 px. Approve one with type, spacing, contrast, focus, crop and motion samples and rights log. |
+| 01 | Visual direction and design system | Compare three directions at 375 and 1440 px. Approve one with type, spacing, contrast, focus, crop and motion samples and rights log. |
 | 02 | Application foundation | Fresh local setup passes type check, lint and production build. Static sample project opens directly without JS. Invalid references fail build. |
 | 03 | Cinematic homepage | Hero, selected work and inquiry reachable with keyboard and touch. No delayed hero or mandatory intro. |
 | 04 | Architecture project collection | Filters, clear, empty state and back navigation work. Every card opens its canonical URL. |
