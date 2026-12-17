@@ -28,3 +28,6 @@ Retain [performance budgets](architecture.md) and [WCAG 2.2 AA requirements](acc
 4. Record chosen direction, any borrowed elements, required changes and explicit Phase 01 acceptance. Phase 02 needs separate authorization.
 
 Chrome local checks at 1440, 768, 375 and 320 CSS px found no horizontal overflow in any direction. Checked device-width toggle, keyboard Enter, rapid changes, two-image bound and reduced motion. Visual inspection led to wider Atlas rows and higher contrast Cinema controls. Physical devices, screen readers, zoom, cross-browser checks and field performance remain unverified.
+
+## Owner decision
+D — Hybrid accepted and published on main at 4254e2e. Use Folio warmth, Cinema image scale and Atlas navigation. Original review files preserved.

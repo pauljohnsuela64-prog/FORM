@@ -1,7 +1,10 @@
-# FORM
-A digital studio visit for prospective architecture and interiors clients. Let people judge the work, understand a design choice and start a conversation. The studio story and sample commissions are provisional until verified.
+# FORM · Phase 02
+An architecture and interiors studio foundation. Studio and sample project are fictional. Phase 01 Hybrid D was selected and published at 4254e2e. Phase 02 awaits owner acceptance and publication.
 
-Start with [progress](docs/progress.md) and the [roadmap](docs/roadmap.md). See [research and direction](docs/research.md), [technical decisions](docs/architecture.md), [terms](GLOSSARY.md), [acceptance](docs/acceptance.md) and [handoff](docs/handoff.md). Planning only. No install or run step.
+## Local review
+Use Node 24, npm and Chrome. From C:/FORM run `npm ci`, then `npm run check`. The check chains Oxlint, strict TypeScript, Node unit tests, a static production build with size limits and Playwright smoke tests. Local tests use installed Chrome. CI installs Chromium. The tests use port 4317 and write ignored screenshots under .artifacts/.
 
-## Phase 01
-Open [interactive studies](review/index.html) locally. See [owner checks](docs/phase-01.md) and [asset sources](docs/assets.md).
+Run `npm run dev` and open the printed local URL. This command builds once and serves dist via Vite preview. Restart after edits. Visit /projects/house-of-light/ directly with JavaScript disabled. Do not open the generated HTML through file URLs.
+
+See [foundation](docs/phase-02.md), [acceptance](docs/acceptance.md), [progress](docs/progress.md), [roadmap](docs/roadmap.md), [architecture](docs/architecture.md), [assets](docs/assets.md), [glossary](GLOSSARY.md) and [handoff](docs/handoff.md).
+The [Phase 01 review](review/index.html) still opens independently from disk. No production homepage sequence is included.
