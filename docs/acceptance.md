@@ -1,0 +1,21 @@
+# Acceptance
+## Manual Phase 00 gate
+1. In Git Bash run the following from the central workspace. Expect form's brief, /c/FORM, main with no commits, planning files and a Phase 00 handoff.
+   
+       cd /c/PolPol-AI-Workspace
+       bash scripts/agent.sh plan project form
+       cat projects/form/brief.md
+       bash scripts/project.sh locate form
+       bash scripts/project.sh inspect form
+       bash scripts/memory.sh resume project form
+       git -C /c/FORM status --short --branch
+
+2. Read research, architecture and all fourteen roadmap entries. Confirm the guided sequence plus direct browsing, provisional studio content, asset rights policy, zero-cost delivery and email draft assumption. Record changes or acceptance before Phase 01.
+3. Confirm planning files only, no packages, publication or commits. No browser demo exists at this gate.
+
+## Future verification
+Target [WCAG 2.2 AA](https://www.w3.org/TR/WCAG22/). Test 320, 375, 768, 1024 and 1440 CSS px, landscape, 200% text size and 400% zoom reflow. No clipped text or sideways page scroll. Check current Chromium, Firefox and Safari including touch devices. Record unavailable coverage.
+- Tab through skip link, navigation, filters, room links, comparison, inquiry and back. Verify logical order, visible unobscured focus, Escape and focus return for overlays. No hover-only or drag-only action. Aim for 44 px targets, minimum 24 px.
+- Check headings, landmarks, image descriptions, decorative empty alt, accessible names, filter announcements and errors with NVDA and VoiceOver. Verify 4.5:1 text, 3:1 large text and UI contrast. Never rely on color alone.
+- Repeat with reduced motion, disabled JS and slow images. Check native links and static alternatives. Run automated accessibility scans alongside manual testing.
+- Test content validation, filter state and draft formatting with fixtures. Smoke test production deep links and a complete browse-to-inquiry path. Run three cold Lighthouse mobile trials per template, report median LCP and CLS, inspect interaction traces and compare bytes against architecture. Record device, throttle settings, failures and retests.
