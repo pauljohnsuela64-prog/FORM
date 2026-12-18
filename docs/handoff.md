@@ -1,12 +1,12 @@
 ## Updated
-- FORM feat/form-phase-03 | base 3a0990a | uncommitted
+- 2026-12-18 | FORM feat/form-phase-04 | base 67fc703 | uncommitted
 ## Objective
-- Phase 03 final validation. Owner accepted 12/12 including physical-device performance.
+- Architecture collection only. Phase 03 PR #3 merged and merge CI passed.
 ## Completed and verified
-- npm run check passed 4 unit and 8 browser tests and byte budgets. Unchanged measure.mjs median p95 14.4 ms mobile and desktop. Added scripts/profile.mjs for controlled browser comparisons. No runtime changes during validation. Codebase Memory indexed C-FORM in fast mode.
+- Four fictional studies, category URL history and static fallback. npm run check passed 6 unit and 14 browser tests. Collection median p95 13.1 ms mobile and 11.2 desktop. C-FORM index verified.
 ## Current state / blockers
-- Ready for publication. Some slow frames and long GPU process tasks in both modes. Historical 25–26 ms cause unconfirmed. Remote CI pending.
+- Awaiting owner acceptance and publication. One homepage desktop run exceeded 16.7 ms, median 14.2. Physical checks and remote CI pending.
 ## Next action
-- Await explicit publication authorization. Phase 04 blocked until publication verified.
+- Review docs/acceptance.md. Keep Phase 05 blocked until Phase 04 acceptance and publication.
 ## Relevant files or references
-- C:/FORM/docs/phase-03.md, docs/acceptance.md, docs/progress.md and scripts/profile.mjs
+- C:/FORM/docs/phase-04.md, docs/assets.md, docs/progress.md, src/pages/Architecture.tsx and .artifacts/

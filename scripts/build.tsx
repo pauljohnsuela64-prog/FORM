@@ -3,7 +3,7 @@ import { renderToStaticMarkup } from 'react-dom/server'
 import { mkdirSync, readFileSync, writeFileSync, copyFileSync } from 'node:fs'
 import { gzipSync } from 'node:zlib'
 import { Shell } from '../src/pages/Shell'
-import { projects, plates, validate, type Project } from '../src/content/catalog'
+import { projects, plates, architecture, featured, validate, type Project } from '../src/content/catalog'
 import { projectPath, sectionPath, sections } from '../src/utils/routes'
 
 validate(projects)
@@ -15,8 +15,8 @@ await build({
   }}
 })
 mkdirSync('dist/assets', {recursive:true})
-function copy(file:string) {
-  copyFileSync('review/assets/'+file, 'dist/assets/'+file)
+function copy(file:string,folder="review/assets/") {
+  copyFileSync(folder+file, 'dist/assets/'+file)
   return readFileSync('dist/assets/'+file).length
 }
 function budget(name:string, bytes:number, limit:number) {
@@ -33,13 +33,17 @@ for(const font of ['dm-sans','instrument-serif']){
   copy(font+'.txt')
 }
 budget('Fonts',fonts,100000)
-let previews = 0
-for(const {file} of plates.values()){
-  const mobile = copy(file+'-720.webp')
-  const wide = copy(file+'-1600.webp')
+function imageWeight(project:Project, width:number){
+  return readFileSync('dist/assets/'+plates.get(project.cover)!.file+'-'+width+'.webp').length
+}
+for(const {file,collectionAsset} of plates.values()){
+  const folder=collectionAsset?'assets/architecture/':'review/assets/'
+  if(collectionAsset) budget('Small preview',copy(file+'-480.webp',folder),350000)
+  const mobile = copy(file+'-720.webp',folder)
+  const wide = copy(file+'-1600.webp',folder)
   budget('Mobile plate', mobile,350000)
   budget('Desktop plate', wide,600000)
-  previews += mobile
+
 }
 function page(path:string,title:string,project?:Project){
   const html = '<!doctype html>'+renderToStaticMarkup(
@@ -51,7 +55,9 @@ function page(path:string,title:string,project?:Project){
     </head><body><Shell path={path} title={title} project={project}/></body></html>)
   mkdirSync('dist'+path,{recursive:true})
   writeFileSync('dist'+path+'index.html',html)
-  budget(path,Buffer.byteLength(html)+js+css+fonts+(project ? readFileSync('dist/assets/'+plates.get(project.cover)!.file+'-1600.webp').length : 0)+(path==='/' ? previews : 0),1000000)
+  const previews = path==='/' ? featured : path==='/architecture/' ? architecture : []
+  const media = previews.reduce((sum,p)=>sum+imageWeight(p,path==='/architecture/' && !plates.get(p.cover)!.collectionAsset ? 1600 : 720),0)
+  budget(path,Buffer.byteLength(html)+js+css+fonts+(project ? imageWeight(project,1600) : 0)+media,1000000)
 }
 page('/','Architecture & Interiors',projects[0])
 for(const name of sections) page(sectionPath(name),name)

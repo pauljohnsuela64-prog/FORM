@@ -1,11 +1,14 @@
 import './styles/base.css'
 import './styles/home.css'
+import './styles/architecture.css'
+import { mountCollection } from './features/projects/filters'
 import { mountThresholds } from './motion/thresholds'
 
 function mount() {
   const controller = new AbortController()
   const {signal} = controller
   mountThresholds(signal)
+  mountCollection(signal)
   const menu = document.querySelector('details')!
   menu.addEventListener('focusout',event=>{
     if(event.relatedTarget instanceof Node && !menu.contains(event.relatedTarget)) menu.open=false

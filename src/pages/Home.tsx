@@ -1,4 +1,4 @@
-import { plates, projects } from '../content/catalog'
+import { plates, featured } from '../content/catalog'
 import { projectPath } from '../utils/routes'
 
 const views = [
@@ -46,7 +46,7 @@ export function Home(){
     </section>
     <section id="works">
       <div className="row"><h2>Selected works</h2><span className="label">Fictional studies / 01–03</span></div>
-      <div className="gallery">{projects.map((p,i)=>{
+      <div className="gallery">{featured.map((p,i)=>{
         const plate=plates.get(p.cover)!
         return <a key={p.slug} className="work" href={projectPath(p.slug)}>
           <div className="crop"><img loading="lazy" src={'/assets/'+plate.file+'-720.webp'} alt={plate.alt}/></div>

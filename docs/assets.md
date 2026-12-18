@@ -15,3 +15,11 @@ The build copies 0-720.webp and 0-1600.webp for the fictional facade sample, bot
 
 ## Phase 03
 The first three Unsplash entries above are reused unchanged for Thresholds, numbered previews and sample routes. House of Light uses 0, Morning Room uses 4 and Timber Fold uses 3. The montage illustrates unrelated spaces. No common building or commission is asserted. The inline locator in Home.tsx is an original schematic. Font licenses continue to ship. No new external assets.
+
+## Phase 04 · 2026-12-18
+Individual listings marked free under the [Unsplash License](https://unsplash.com/license). Images are illustrative references for fictional studies. No authorship of the buildings or client relationship is claimed. Check property approvals before public launch. Credits appear in the sample template. House of Light continues to use 0 above.
+- assets/architecture/a1-*.webp · [Julia Taubitz — Shadow Court](https://unsplash.com/photos/modern-concrete-building-facade-with-geometric-shadows-wcdlRkLTtrg) · [source](https://images.unsplash.com/photo-1774023451403-bc94b6d6e934)
+- assets/architecture/a2-*.webp · [Thierry Lemaitre — Grove House](https://unsplash.com/photos/modern-wooden-cabin-in-autumn-forest-vQjrfnJUVys) · [source](https://images.unsplash.com/photo-1795204788955-171326bb0f60)
+- assets/architecture/a5-*.webp · [Flipboard — Arc Pavilion](https://unsplash.com/photos/minimalist-photography-of-white-archway-n2pgrCX4PFM) · [source](https://images.unsplash.com/photo-1525286376485-60c84ee403d1)
+
+CDN WebP derivatives at 480, 720 and 1600 pixels wide. a1 and a2 use centered 5:6 preview crops and 1600×960 / 1600×1050 detail crops respectively. a5 retains its original proportions. The gallery uses CSS object-fit. No new fonts.
