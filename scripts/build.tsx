@@ -33,13 +33,13 @@ for(const font of ['dm-sans','instrument-serif']){
   copy(font+'.txt')
 }
 budget('Fonts',fonts,100000)
-let largest = 0
+let previews = 0
 for(const {file} of plates.values()){
   const mobile = copy(file+'-720.webp')
   const wide = copy(file+'-1600.webp')
   budget('Mobile plate', mobile,350000)
   budget('Desktop plate', wide,600000)
-  largest = Math.max(largest, mobile, wide)
+  previews += mobile
 }
 function page(path:string,title:string,project?:Project){
   const html = '<!doctype html>'+renderToStaticMarkup(
@@ -51,8 +51,8 @@ function page(path:string,title:string,project?:Project){
     </head><body><Shell path={path} title={title} project={project}/></body></html>)
   mkdirSync('dist'+path,{recursive:true})
   writeFileSync('dist'+path+'index.html',html)
-  budget(path,Buffer.byteLength(html)+js+css+fonts+(project ? largest : 0),1000000)
+  budget(path,Buffer.byteLength(html)+js+css+fonts+(project ? readFileSync('dist/assets/'+plates.get(project.cover)!.file+'-1600.webp').length : 0)+(path==='/' ? previews : 0),1000000)
 }
-page('/','Index',projects[0])
+page('/','Architecture & Interiors',projects[0])
 for(const name of sections) page(sectionPath(name),name)
 for(const project of projects) page(projectPath(project.slug),project.title,project)

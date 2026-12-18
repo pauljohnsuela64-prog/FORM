@@ -1,4 +1,5 @@
 # FORM roadmap
+Phase 02 published at 3a0990a. Phase 03 accepted (12/12). Phase 04 remains blocked pending verified Phase 03 publication.
 Each phase requires recorded evidence and manual acceptance before advancing. Apply accessibility, performance and rights checks throughout. Later audits consolidate the results.
 
 | Phase | Scope | Exit evidence |

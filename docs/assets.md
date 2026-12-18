@@ -12,3 +12,6 @@ Free local Latin 400 normal WOFF2 files from Fontsource via jsDelivr. SIL Open F
 
 ## Phase 02
 The build copies 0-720.webp and 0-1600.webp for the fictional facade sample, both WOFF2 files and both license texts unchanged from review/assets into dist/assets. Credit nad Assa in the figure. No new photography. Recheck visible address and rights before public deployment.
+
+## Phase 03
+The first three Unsplash entries above are reused unchanged for Thresholds, numbered previews and sample routes. House of Light uses 0, Morning Room uses 4 and Timber Fold uses 3. The montage illustrates unrelated spaces. No common building or commission is asserted. The inline locator in Home.tsx is an original schematic. Font licenses continue to ship. No new external assets.
