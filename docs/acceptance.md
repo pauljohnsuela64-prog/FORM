@@ -27,3 +27,21 @@ Target [WCAG 2.2 AA](https://www.w3.org/TR/WCAG22/). Test 320, 375, 768, 1024 an
 - [ ] Check browser zoom, OS reduced motion and direct sample route with JavaScript disabled.
 - [ ] Confirm original review/index.html still works and no cinematic sequence is included.
 - [ ] Record owner acceptance. Verify separate authorized publication before Phase 03.
+
+## Phase 03 manual review · Accepted
+Owner confirmed all 12 checks, including physical-device performance.
+
+- [x] Hybrid D homepage composition
+- [x] Doorway entrance
+- [x] Facade, Interior and Detail selection
+- [x] Rapid switching and reversal
+- [x] Photograph, caption and locator synchronization
+- [x] Scroll transitions and photographic parallax
+- [x] Three selected work links
+- [x] Mobile menu and keyboard access
+- [x] Reduced motion and JavaScript-disabled navigation
+- [x] Physical-device performance
+- [x] Fictional-project disclosures
+- [x] Approved for publication
+
+Publication remains a separate action. Phase 04 stays blocked until publication is verified.

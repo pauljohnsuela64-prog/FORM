@@ -1,27 +1,24 @@
 import './styles/base.css'
+import './styles/home.css'
+import { mountThresholds } from './motion/thresholds'
 
-const toggle = document.querySelector<HTMLButtonElement>('#toggle')!
-const links = document.querySelector<HTMLElement>('#links')!
-const mobile = matchMedia('(max-width: 56rem)')
-
-function render(open: boolean) {
-  toggle.hidden = !mobile.matches
-  links.hidden = mobile.matches && !open
-  toggle.setAttribute('aria-expanded', String(!links.hidden))
-  toggle.textContent = open ? 'Close' : 'Menu'
-}
 function mount() {
   const controller = new AbortController()
-  const options = {signal: controller.signal}
-  render(false)
-  toggle.addEventListener('click', () => render(!!links.hidden), options)
+  const {signal} = controller
+  mountThresholds(signal)
+  const menu = document.querySelector('details')!
+  menu.addEventListener('focusout',event=>{
+    if(event.relatedTarget instanceof Node && !menu.contains(event.relatedTarget)) menu.open=false
+  },{signal})
   document.addEventListener('keydown', event => {
-    if (mobile.matches && event.key === 'Escape' && !links.hidden) {
-      render(false)
-      toggle.focus()
+    if (event.key === 'Escape' && menu.open) {
+      menu.open = false
+      menu.querySelector('summary')!.focus()
     }
-  }, options)
-  mobile.addEventListener('change', () => render(false), options)
+  }, {signal})
+  matchMedia('(max-width: 56rem)').addEventListener('change', () => {
+    menu.open = false
+  }, {signal})
   window.addEventListener('pagehide', () => controller.abort(), {once:true})
 }
 mount()

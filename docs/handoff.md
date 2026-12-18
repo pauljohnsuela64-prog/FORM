@@ -1,12 +1,12 @@
 ## Updated
-- 2026-12-17 | feat/form-phase-02 | base 4254e2e | Phase 02 uncommitted
+- FORM feat/form-phase-03 | base 3a0990a | uncommitted
 ## Objective
-- Hybrid D application foundation. Phase 01 accepted and published at 4254e2e, verified on remote main.
+- Phase 03 final validation. Owner accepted 12/12 including physical-device performance.
 ## Completed and verified
-- Static React/TypeScript/Vite shell, design primitives, typed content and CI configuration. npm ci and npm run check passed locally. Four unit tests and five Chrome tests including JS-off routes and 320/375/768/1440 screenshots.
+- npm run check passed 4 unit and 8 browser tests and byte budgets. Unchanged measure.mjs median p95 14.4 ms mobile and desktop. Added scripts/profile.mjs for controlled browser comparisons. No runtime changes during validation. Codebase Memory indexed C-FORM in fast mode.
 ## Current state / blockers
-- Awaiting Phase 02 owner acceptance and publication. No remote CI run. Codebase Memory transport closed, used source verification. Fictional content only.
+- Ready for publication. Some slow frames and long GPU process tasks in both modes. Historical 25–26 ms cause unconfirmed. Remote CI pending.
 ## Next action
-- Review docs/acceptance.md. Do not start Phase 03 until owner acceptance and Phase 02 publication are both confirmed.
+- Await explicit publication authorization. Phase 04 blocked until publication verified.
 ## Relevant files or references
-- C:/FORM/README.md, docs/phase-02.md, docs/progress.md, docs/roadmap.md, docs/assets.md and .artifacts/
+- C:/FORM/docs/phase-03.md, docs/acceptance.md, docs/progress.md and scripts/profile.mjs

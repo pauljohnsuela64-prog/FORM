@@ -16,3 +16,6 @@ Phase 00 owner acceptance confirmed. Local HEAD and remote main matched da65a34.
 
 ## Phase 02 | 2026-12-17 | Manual acceptance pending
 Phase 01 Hybrid D accepted and merged at 4254e2e. Clean main, origin/main and live remote matched before branching. Phase 02 foundation on feat/form-phase-02 is uncommitted. Local npm ci and npm run check passed. See [evidence](phase-02.md). Remote CI pending. Owner acceptance and publication required before Phase 03.
+
+## Phase 03 | Owner accepted 12/12
+Verified PR #2 merged Phase 02 at 3a0990a. Created feat/form-phase-03 from clean synchronized main. Implemented Hybrid D homepage, native navigation, Thresholds and three illustrative sample links. npm run check passed four unit and eight browser tests. See [performance and decisions](phase-03.md). Remote CI pending publication. Owner confirmed physical-device performance and all other checks. Final npm run check and byte budgets passed. Unchanged benchmark median p95 14.4 ms on both widths. Occasional long GPU process tasks remain. Phase 04 blocked pending publication.

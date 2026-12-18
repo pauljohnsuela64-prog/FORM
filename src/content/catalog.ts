@@ -11,11 +11,17 @@ export interface Project {
   fictional: boolean
 }
 export const plates = new Map<string, Plate>([
-  ['facade', {file: '0', alt: 'Illuminated garden behind a dark gate at dusk', credit: 'nad Assa'}]
+  ['facade', {file: '0', alt: 'Illuminated garden behind a dark gate at dusk', credit: 'nad Assa'}],
+  ['interior',{file:'4',alt:'Daylight through full-height curtains beside a pale sofa',credit:'EZcurtain Life'}],
+  ['detail',{file:'3',alt:'A linear ceiling light in a timber room',credit:'Ryunosuke Kikuno'}]
 ])
 export const projects: Project[] = [{
   title: 'House of Light', slug: 'house-of-light', disciplines: ['Architecture', 'Interiors'],
   cover: 'facade', fictional: true
+}, {
+  title:'Morning Room',slug:'morning-room',disciplines:['Interiors'],cover:'interior',fictional:true
+}, {
+  title:'Timber Fold',slug:'timber-fold',disciplines:['Interiors'],cover:'detail',fictional:true
 }]
 export function validate(items: Project[]) {
   const seen = new Set<string>()

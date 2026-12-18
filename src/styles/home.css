@@ -1,0 +1,75 @@
+.home {min-width:0}
+main:has(.home){display:block;padding:0}
+.hero,.portal,.crop{overflow:hidden;position:relative}
+.hero{height:clamp(28rem,71svh,64rem);color:white;background:#292924}
+.portal,.portal img,.hero:after,.portal:before,.portal:after{position:absolute;inset:0;width:100%;height:100%}
+.portal img{object-position:54% 69%}
+.hero:after{content:'';background:linear-gradient(transparent 35%,rgb(9 9 6/.63) 72%,rgb(9 9 6/.82));pointer-events:none}
+.title,.down{position:absolute;bottom:6%;z-index:1}
+.title{left:4%;font-size:.78rem;text-transform:uppercase;letter-spacing:.16em}
+.title h1{text-transform:none;letter-spacing:-.04em;margin:.6rem 0 0;font-size:clamp(4rem,10vw,12rem)}
+.down{right:4%;border-radius:50%;border:1px solid;justify-content:center;width:54px;height:54px;font-size:1.6rem}
+.down:hover,.down:focus-visible{color:var(--ink);background:var(--paper);text-decoration:none;outline-color:white}
+.rail,.row,#views,.gallery{display:flex;align-items:center;gap:var(--space)}
+.rail{justify-content:space-between;padding:1.6rem 0;border-bottom:1px solid var(--rule);min-height:8rem}
+.rail:has(#views[hidden])::before{content:'';width:17rem;height:44px}
+.rail svg{width:clamp(90px,10vw,145px);color:var(--accent)}
+.rail [role=status]{width:32%;max-width:30rem}
+.rail button{gap:.5rem;border-bottom:2px solid transparent}
+.rail [aria-pressed=true]{border-color:var(--accent);color:var(--accent)}
+.essay{margin:clamp(6rem,14vw,15rem) auto;max-width:70rem}
+.home h2,.home h3{font:400 clamp(3rem,6vw,7rem)/1.04 Instrument,Georgia,serif;letter-spacing:-.035em;margin:0}
+.essay h2{margin:1.3rem 0}
+.essay p{font-size:clamp(1.1rem,1.65vw,1.65rem);max-width:39ch;margin:0 0 0 auto}
+#works{padding-top:2rem;border-top:1px solid var(--rule)}
+.row{justify-content:space-between;flex-wrap:wrap}
+.gallery{align-items:start;margin-top:3rem}
+.work{display:block;flex:1;min-width:0}
+.work:nth-child(2){margin-top:8vw}
+.crop{aspect-ratio:4/5}
+.crop img{height:100%;width:100%;object-fit:cover}
+.work .row{margin:1rem 0 .5rem;gap:.6rem}
+.work h3{font-size:clamp(1.75rem,3vw,4rem);margin-right:auto}
+.work:hover{text-decoration:none}
+.work:hover h3{text-decoration:underline;text-decoration-thickness:1px}
+.studio small{display:block;margin-top:.7rem}
+@media(max-width:56rem){
+  .rail{flex-wrap:wrap;gap:1rem}
+  .rail:has(#views[hidden])::before{width:100%}
+  #views{width:100%;justify-content:space-between}
+  .rail [role=status]{width:calc(100% - 115px);font-size:.9rem}
+  .gallery{flex-wrap:wrap}
+  .work{flex-basis:40%}
+  .work:last-child{max-width:60%}
+}
+@media(max-width:37.5rem){
+  .hero{height:57svh;min-height:22rem}
+  .title{font-size:.65rem;bottom:7%}
+  .title h1{font-size:13vw}
+  .down{bottom:auto;top:1rem;background:#16161399;width:44px;height:44px}
+  #views{gap:4px}
+  .rail{padding:1rem 0}
+  .rail button{font-size:.88rem;gap:.25rem}
+  .rail svg{width:72px}
+  .rail [role=status]{width:calc(100% - 90px);min-height:6rem}
+  .gallery{display:grid;gap:3rem}
+  .work:nth-child(2){margin:0}
+  .work:last-child{max-width:none}
+  .crop{aspect-ratio:1.15}
+}
+@media(prefers-reduced-motion:no-preference){
+  .portal:before,.portal:after{content:'';background:var(--paper);width:43%;z-index:1;animation:door .92s cubic-bezier(.2,.65,.2,1) both;pointer-events:none}
+  .portal:after{left:auto;right:0;animation-name:doorRight}
+  @keyframes door{from{transform:translateX(-30%)}to{transform:translateX(-101%)}}
+  @keyframes doorRight{from{transform:translateX(30%)}to{transform:translateX(101%)}}
+  .portal img+img{animation:passage .6s cubic-bezier(.2,.65,.2,1)}
+  @keyframes passage{from{clip-path:inset(0 44% 0 52%)}to{clip-path:inset(0)}}
+  .work .crop{transition:translate .4s}
+  .work:hover .crop{translate:0 -6px}
+  @supports(animation-timeline:view()){
+    .essay h2,.essay p,.crop{animation:enter linear both;animation-timeline:view();animation-range:entry 0% entry 90%}
+    @keyframes enter{from{opacity:.4;transform:translateY(20px)}to{opacity:1;transform:none}}
+    .crop img{animation:drift linear both;animation-timeline:view()}
+    @keyframes drift{from{transform:scale(1.1) translateY(-4%)}to{transform:scale(1.1) translateY(4%)}}
+  }
+}
