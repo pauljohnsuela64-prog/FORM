@@ -45,3 +45,12 @@ Owner confirmed all 12 checks, including physical-device performance.
 - [x] Approved for publication
 
 Publication remains a separate action. Phase 04 stays blocked until publication is verified.
+
+## Phase 04 · Owner review
+- [ ] Check the 320, 375, 768 and 1440px spreads, type, crops and visible fictional labels.
+- [ ] Filter Houses and Pavilions by keyboard and touch. Confirm counts 2 / 2 and All studies 4.
+- [ ] Reload or share /architecture/?category=houses. Verify back and forward, then test ?category=removed and Reset filter.
+- [ ] Follow all four cards. Confirm correct sample title, credit and return navigation.
+- [ ] Test reduced motion, focus visibility, zoom, screen reader count and unfiltered no-script access.
+- [ ] Recheck homepage Thresholds, physical scrolling and the measurements in docs/phase-04.md.
+- [ ] Record owner acceptance. Verify publication separately before Phase 05.

@@ -19,3 +19,6 @@ Phase 01 Hybrid D accepted and merged at 4254e2e. Clean main, origin/main and li
 
 ## Phase 03 | Owner accepted 12/12
 Verified PR #2 merged Phase 02 at 3a0990a. Created feat/form-phase-03 from clean synchronized main. Implemented Hybrid D homepage, native navigation, Thresholds and three illustrative sample links. npm run check passed four unit and eight browser tests. See [performance and decisions](phase-03.md). Remote CI pending publication. Owner confirmed physical-device performance and all other checks. Final npm run check and byte budgets passed. Unchanged benchmark median p95 14.4 ms on both widths. Occasional long GPU process tasks remain. Phase 04 blocked pending publication.
+
+## Phase 04 · 2026-12-18 · Owner acceptance pending
+PR #3 merged at 67fc703 and remote CI passed. Architecture collection implemented with four fictional project links, two catalog categories and static fallback. Six unit and fourteen browser tests passed. See [Phase 04](phase-04.md) for medians and variability. Block Phase 05 until acceptance and publication.

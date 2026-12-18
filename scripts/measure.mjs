@@ -1,5 +1,7 @@
 import { preview } from 'vite'
 import { chromium } from '@playwright/test'
+const route=process.argv[2] || '/'
+if(!['/','/architecture/'].includes(route)) throw new Error('Unknown benchmark route')
 const server=await preview({preview:{host:'127.0.0.1',port:4359,strictPort:true}})
 const browser=await chromium.launch({channel:'chrome'})
 try {
@@ -11,7 +13,7 @@ try {
    new PerformanceObserver(list=>{for(const e of list.getEntries())window.metrics.lcp=e.startTime}).observe({type:'largest-contentful-paint',buffered:true})
    new PerformanceObserver(list=>{for(const e of list.getEntries())if(!e.hadRecentInput)window.metrics.cls+=e.value}).observe({type:'layout-shift',buffered:true})
   })
-  await page.goto('http://127.0.0.1:4359/')
+  await page.goto('http://127.0.0.1:4359'+route)
   await page.waitForTimeout(1800)
   console.log(width,await page.evaluate(async()=>{
     const bytes=performance.getEntries().filter(e=>['navigation','resource'].includes(e.entryType)).reduce((n,e)=>n+e.transferSize,0)
