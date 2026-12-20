@@ -6,6 +6,7 @@ import { Shell } from '../src/pages/Shell'
 import { projects, plates, architecture, featured, validate, type Project } from '../src/content/catalog'
 import { projectPath, sectionPath, sections } from '../src/utils/routes'
 
+import { plans } from '../src/content/plans'
 import { stories } from '../src/content/stories'
 
 import { interiors, validateRooms } from '../src/content/rooms'
@@ -13,6 +14,7 @@ import { interiors, validateRooms } from '../src/content/rooms'
 validate(projects)
 validateRooms()
 for(const project of projects){
+  if(!plans[project.slug]) throw new Error('Missing plan for '+project.slug)
   const story=stories[project.slug]
   if(!story || (story.reference && !plates.has(story.reference.key)))
     throw new Error('Missing narrative or reference for '+project.slug)

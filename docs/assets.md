@@ -30,3 +30,6 @@ No new media. The opening and close view share one licensed file per study and u
 ## Phase 06 · 2026-12-20
 [GoodLifeConstruction — living room](https://unsplash.com/photos/modern-living-room-with-minimalist-furniture-and-decor-e0oJLc5FYsg) was marked free under the [Unsplash License](https://unsplash.com/license) on review. [Image source](https://images.unsplash.com/photo-1771888703723-01d85da1dae1). Local assets/interiors/sitting-{720,1600}.webp use the source CDN at those widths, quality 75. CSS crops to the viewport. The opening caption credits the account. This independent image establishes the atmosphere and makes no claim about the fictional buildings. Verify any additional property or artwork permissions before public deployment.
 Room sections reuse credited 720px plates 0, 4 and 3. The six proposed finish colours are CSS illustrations, not manufacturer samples. Existing local type licenses are unchanged.
+
+## Phase 07 · 2026-12-20
+Original inline SVG schematics in src/content/plans.ts and src/features/projects/SpatialStudy.tsx, with two original states per project in src/features/projects/Drawing.tsx. Six fictional layouts, unscaled, for design discussion only. Each pair uses a common viewpoint and geometry. No documentary before/after photography, external assets or new font files. Existing photographs retain their independent credits.

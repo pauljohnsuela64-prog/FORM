@@ -1,6 +1,7 @@
 import './styles/base.css'
 import './styles/home.css'
 import './styles/architecture.css'
+import { mountComparison } from './features/projects/comparison'
 import { mountCollection } from './features/projects/filters'
 import { mountThresholds } from './motion/thresholds'
 
@@ -9,6 +10,7 @@ function mount() {
   const {signal} = controller
   mountThresholds(signal)
   mountCollection(signal)
+  mountComparison(signal)
   const menu = document.querySelector<HTMLDetailsElement>('header details')!
   menu.addEventListener('focusout',event=>{
     if(event.relatedTarget instanceof Node && !menu.contains(event.relatedTarget)) menu.open=false
