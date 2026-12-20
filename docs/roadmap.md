@@ -1,5 +1,5 @@
 # FORM roadmap
-Phase 02 published at 3a0990a. Phase 03 accepted (12/12). Phase 03 published at 67fc703. Phase 04 published at 7efc5c0. Phase 05 awaits owner acceptance and publication. Phase 06 blocked until both pass.
+Phase 02 published at 3a0990a. Phase 03 accepted (12/12). Phase 03 published at 67fc703. Phase 04 published at 7efc5c0. Phase 05 published at f67f69f. Phase 06 awaits owner acceptance and publication. Phase 07 blocked until both pass.
 Each phase requires recorded evidence and manual acceptance before advancing. Apply accessibility, performance and rights checks throughout. Later audits consolidate the results.
 
 | Phase | Scope | Exit evidence |

@@ -23,5 +23,8 @@ Verified PR #2 merged Phase 02 at 3a0990a. Created feat/form-phase-03 from clean
 ## Phase 04 · Published via PR #4 at 7efc5c0
 PR #3 merged at 67fc703 and remote CI passed. Architecture collection implemented with four fictional project links, two catalog categories and static fallback. Six unit and fourteen browser tests passed. See [Phase 04](phase-04.md) for medians and variability. Phase 04 complete.
 
-## Phase 05 · 2026-12-20 · Owner review pending
-Verified clean feat/form-phase-05, main and origin/main at 7efc5c0. Replaced six sample routes with credited, fictional studies. Local lint, types, 6 unit and 21 browser tests and all build budgets passed. See [Phase 05 measurements](phase-05.md). Await owner acceptance before publication. Phase 06 remains blocked.
+## Phase 05 · Published via PR #5 at f67f69f
+Verified clean feat/form-phase-05, main and origin/main at 7efc5c0. Replaced six sample routes with credited, fictional studies. Local lint, types, 6 unit and 21 browser tests and all build budgets passed. See [Phase 05 measurements](phase-05.md). All 13 owner checks passed. Phase 05 complete.
+
+## Phase 06 · 2026-12-20 · Owner review pending
+Three room studies and six material notes integrated with existing projects. All 33 tests, lint, types, build and budgets passed. See [Phase 06](phase-06.md). Await owner review before publication. Phase 07 remains blocked.

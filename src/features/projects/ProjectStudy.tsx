@@ -40,7 +40,7 @@ export function ProjectStudy({project}: {project: Project}) {
       </div>
     </section>
 
-    <section className="case-grid material">
+    <section id="materials" className="case-grid material">
       <figure>
         <div className="fragment">
           <ArchitecturalImage plate={cover} crop={story.focus}/>
@@ -63,7 +63,11 @@ export function ProjectStudy({project}: {project: Project}) {
     </figure>}
 
     <div className="case-end">
-      <a href="/architecture/">Architecture collection ↗</a>
+      <div>
+        <a href="/architecture/">Architecture collection ↗</a>
+        {project.disciplines.includes('Interiors') &&
+          <a className="interior-return" href={'/interiors/#'+project.slug}>Interior study ↗</a>}
+      </div>
       <p>Fictional proposal. Photographs illustrate the design ideas and remain the work of their credited creators.</p>
     </div>
     <div className="neighbors">
