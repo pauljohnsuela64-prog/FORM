@@ -63,12 +63,22 @@ Publication remains a separate action. Phase 04 stays blocked until publication 
 - [x] Try reduced motion, JavaScript off, a slow connection and real-device scrolling. Review screen-reader order and labels.
 - [x] Review npm run check and docs/phase-05.md. Record approval before publication. Verify publication before Phase 06.
 
-## Phase 06 · Owner review
-- [ ] Review /interiors/ at 320, 375, 768 and 1440 CSS pixels. Check the aperture, typography, image crops and credits.
-- [ ] Use all three room links by touch and keyboard. Confirm focus, bookmarkable room fragments and Back/Forward behavior.
-- [ ] Open and close both material notes in every room. Check proposed finishes, visible labels and reading order.
-- [ ] Follow Material study and Interior study back to the same room. Follow each Related link.
-- [ ] Verify House of Light opens the same project from Architecture and Interiors. Recheck collection filters and homepage Thresholds.
-- [ ] Test reduced motion, JavaScript off, slow image loading, 200% zoom and screen-reader navigation.
-- [ ] Check scrolling and tap targets on physical devices. Confirm fictional status and independent references.
-- [ ] Review local measurements, record approval and verify separate publication before Phase 07.
+## Phase 06 · Owner confirmed 14/14, published at a51f62d
+- [x] Review /interiors/ at 320, 375, 768 and 1440 CSS pixels. Check the aperture, typography, image crops and credits.
+- [x] Use all three room links by touch and keyboard. Confirm focus, bookmarkable room fragments and Back/Forward behavior.
+- [x] Open and close both material notes in every room. Check proposed finishes, visible labels and reading order.
+- [x] Follow Material study and Interior study back to the same room. Follow each Related link.
+- [x] Verify House of Light opens the same project from Architecture and Interiors. Recheck collection filters and homepage Thresholds.
+- [x] Test reduced motion, JavaScript off, slow image loading, 200% zoom and screen-reader navigation.
+- [x] Check scrolling and tap targets on physical devices. Confirm fictional status and independent references.
+- [x] Review local measurements, record approval and verify separate publication before Phase 07.
+
+## Phase 07 · Owner review
+- [ ] Open Floor plan on all six projects. Confirm the drawings are conceptual, fictional and clearly labeled.
+- [ ] Follow each marker and its matching list link. Verify the highlighted heading, notes and browser history.
+- [ ] Compare the drawings by dragging left and right. Check Before, Split and After at both ends.
+- [ ] Try tap, touch drag and vertical scrolling on a physical phone. Review 320, 375, 768 and 1440px.
+- [ ] Tab through links and controls. Check focus, Home, End, arrows, spoken percentages and captions at zoom.
+- [ ] With JavaScript off verify both drawings, captions, plan links and room explanations. Repeat with reduced motion.
+- [ ] Verify the interiors return link, architecture filters, previous/next navigation and homepage Thresholds.
+- [ ] Review local performance and approve Phase 07 before publication. Verify publication before starting Phase 08.

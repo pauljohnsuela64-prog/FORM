@@ -26,5 +26,8 @@ PR #3 merged at 67fc703 and remote CI passed. Architecture collection implemente
 ## Phase 05 · Published via PR #5 at f67f69f
 Verified clean feat/form-phase-05, main and origin/main at 7efc5c0. Replaced six sample routes with credited, fictional studies. Local lint, types, 6 unit and 21 browser tests and all build budgets passed. See [Phase 05 measurements](phase-05.md). All 13 owner checks passed. Phase 05 complete.
 
-## Phase 06 · 2026-12-20 · Owner review pending
-Three room studies and six material notes integrated with existing projects. All 33 tests, lint, types, build and budgets passed. See [Phase 06](phase-06.md). Await owner review before publication. Phase 07 remains blocked.
+## Phase 06 · Published via PR #6 at a51f62d
+Three room studies and six material notes integrated with existing projects. All 33 tests, lint, types, build and budgets passed. See [Phase 06](phase-06.md). Owner confirmed all 14 checks passed.
+
+## Phase 07 · 2026-12-20 · Owner review pending
+All six projects include plans and illustrative before/after views. Interiors link directly to #plan. Lint, TypeScript, 39 tests and all size budgets passed locally. See [Phase 07](phase-07.md). Wait for owner approval before publication. Phase 08 remains blocked.

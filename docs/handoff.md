@@ -1,12 +1,12 @@
 ## Updated
-- 2026-12-20 | FORM feat/form-phase-06 | base f67f69f | uncommitted
+- 2026-12-20 | FORM feat/form-phase-07 | base a51f62d | uncommitted
 ## Objective
-- Phase 05 merged via PR #5. Phase 06 interior experience only.
+- Phase 06 merged via PR #6. Phase 07 conceptual plans and illustrative comparisons only.
 ## Completed and verified
-- Three rooms, six material disclosures, canonical project links and return fragments. npm run check passed 6 unit and 27 browser tests. All byte limits passed. Interiors median p95 6.3 ms at 375, 6.4 ms at 1440.
+- Six SVG plans with 18 linked zones and six aligned original drawing pairs. npm run check passed 6 unit and 33 browser tests. Budget checks passed. Two studied routes measured 6.5–6.7 ms median p95.
 ## Current state / blockers
-- Owner review pending. Physical device, assistive technology and remote CI unverified.
+- Awaiting owner acceptance. Touch emulated in Chrome. Physical devices, screen readers, other browsers and remote CI pending.
 ## Next action
-- See docs/acceptance.md. Wait for owner acceptance before Git publication. Phase 07 blocked until acceptance and publication.
+- Review docs/acceptance.md. No Git publication before approval. Phase 08 blocked pending acceptance and publication.
 ## Relevant files or references
-- C:/FORM/docs/phase-06.md, docs/progress.md, src/pages/Interiors.tsx and .artifacts/interiors-*.png
+- C:/FORM/docs/phase-07.md, docs/progress.md, src/features/projects/SpatialStudy.tsx and .artifacts/

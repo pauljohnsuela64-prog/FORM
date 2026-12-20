@@ -50,6 +50,7 @@ export function Interiors(){
           </details>)}
           <div className="room-links">
             <a className="material-link" href={path+'#materials'}>Material study ↗</a>
+            <a className="plan-link" href={path+'#plan'}>Floor plan ↗</a>
             <a className="related" href={projectPath(related.slug)}>Related · {related.title} →</a>
           </div>
         </div>

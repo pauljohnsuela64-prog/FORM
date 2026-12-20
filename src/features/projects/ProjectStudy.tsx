@@ -1,5 +1,6 @@
 import { ArchitecturalImage } from '../../components/primitives'
 import { plates, projects, type Project } from '../../content/catalog'
+import { SpatialStudy } from './SpatialStudy'
 import { stories } from '../../content/stories'
 import { projectPath } from '../../utils/routes'
 
@@ -17,7 +18,10 @@ export function ProjectStudy({project}: {project: Project}) {
         <span className="label">Fictional study &nbsp; / &nbsp; {project.number}</span>
         <h1>{project.title}</h1>
       </div>
-      <a href="#concept">Read the study <span aria-hidden="true">↓</span></a>
+      <div className="case-links">
+        <a href="#concept">Read the study <span aria-hidden="true">↓</span></a>
+        <a href="#plan">Floor plan ↓</a>
+      </div>
     </div>
 
     <figure>
@@ -62,6 +66,7 @@ export function ProjectStudy({project}: {project: Project}) {
       <p>{story.reference.caption}</p>
     </figure>}
 
+    <SpatialStudy slug={project.slug}/>
     <div className="case-end">
       <div>
         <a href="/architecture/">Architecture collection ↗</a>
