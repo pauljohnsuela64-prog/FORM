@@ -23,3 +23,6 @@ Individual listings marked free under the [Unsplash License](https://unsplash.co
 - assets/architecture/a5-*.webp · [Flipboard — Arc Pavilion](https://unsplash.com/photos/minimalist-photography-of-white-archway-n2pgrCX4PFM) · [source](https://images.unsplash.com/photo-1525286376485-60c84ee403d1)
 
 CDN WebP derivatives at 480, 720 and 1600 pixels wide. a1 and a2 use centered 5:6 preview crops and 1600×960 / 1600×1050 detail crops respectively. a5 retains its original proportions. The gallery uses CSS object-fit. No new fonts.
+
+## Phase 05 · 2026-12-20
+No new media. The opening and close view share one licensed file per study and use CSS focal crops. Credits follow both figures. The additional photographs are independent visual references drawn from the license entries above. House of Light pairs with 4 (EZcurtain Life), Timber Fold with a2 (Thierry Lemaitre), Shadow Court with a5 (Flipboard), and Grove House with 3 (Ryunosuke Kikuno). Morning Room and Arc Pavilion use only their own cover. No association between photographed sites or studio authorship is implied. Recheck rights before public deployment.

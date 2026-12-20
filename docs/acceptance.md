@@ -54,3 +54,11 @@ Publication remains a separate action. Phase 04 stays blocked until publication 
 - [ ] Test reduced motion, focus visibility, zoom, screen reader count and unfiltered no-script access.
 - [ ] Recheck homepage Thresholds, physical scrolling and the measurements in docs/phase-04.md.
 - [ ] Record owner acceptance. Verify publication separately before Phase 05.
+
+## Phase 05 · Owner review
+- [ ] Open /projects/house-of-light/ and /projects/grove-house/ at 320, 375, 768 and 1440px. Check entry, image focus, text contrast, spacing and captions.
+- [ ] Read all six studies. Verify fictional disclosures, proposed materials and photo credits. Check that Morning Room and Arc Pavilion omit the extra image cleanly.
+- [ ] Activate Read the study, Previous and Next by keyboard and touch. Check the 06 ↔ 01 wrap and focus visibility at 200% zoom.
+- [ ] Start from /architecture/?category=pavilions, open Shadow Court and use browser Back. Confirm the filter and count. Check Forward, direct links and the homepage Thresholds controls.
+- [ ] Try reduced motion, JavaScript off, a slow connection and real-device scrolling. Review screen-reader order and labels.
+- [ ] Review npm run check and docs/phase-05.md. Record approval before publication. Verify publication before Phase 06.

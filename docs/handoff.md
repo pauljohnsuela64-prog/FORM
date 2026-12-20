@@ -1,12 +1,12 @@
 ## Updated
-- 2026-12-18 | FORM feat/form-phase-04 | base 67fc703 | uncommitted
+- 2026-12-20 | FORM feat/form-phase-05 | base 7efc5c0 | uncommitted
 ## Objective
-- Architecture collection only. Phase 03 PR #3 merged and merge CI passed.
+- Phase 04 merged via PR #4. Phase 05 covers the six existing project URLs only.
 ## Completed and verified
-- Four fictional studies, category URL history and static fallback. npm run check passed 6 unit and 14 browser tests. Collection median p95 13.1 ms mobile and 11.2 desktop. C-FORM index verified.
+- Static narratives, credited close views, optional references, native navigation and motion. Local npm run check passed six unit and 21 browser tests. Budgets passed. House of Light and Timber Fold median p95 6.3 ms at 375 and 1440.
 ## Current state / blockers
-- Awaiting owner acceptance and publication. One homepage desktop run exceeded 16.7 ms, median 14.2. Physical checks and remote CI pending.
+- Pending owner acceptance and publication. Real devices, screen readers and remote CI pending.
 ## Next action
-- Review docs/acceptance.md. Keep Phase 05 blocked until Phase 04 acceptance and publication.
+- Review docs/acceptance.md. No Git publication before approval. Keep Phase 06 blocked until acceptance and publication.
 ## Relevant files or references
-- C:/FORM/docs/phase-04.md, docs/assets.md, docs/progress.md, src/pages/Architecture.tsx and .artifacts/
+- C:/FORM/docs/phase-05.md, docs/progress.md, src/features/projects/ProjectStudy.tsx and .artifacts/
