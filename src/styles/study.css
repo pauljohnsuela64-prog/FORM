@@ -1,0 +1,56 @@
+main:has(.case){display:block;padding-block:0}
+.case{--gap:clamp(4rem,9vw,10rem)}
+.case-heading,.case figcaption,.case-end,.neighbors{
+  display:flex;justify-content:space-between;align-items:end;gap:1rem;
+}
+.case-heading{padding-block:clamp(2rem,4vw,5rem)}
+.case h1{font-size:clamp(3.5rem,9.6vw,11rem);margin:.65rem 0 0}
+.case-heading a,.case-end a{gap:1rem;border-bottom:1px solid var(--accent);color:var(--accent)}
+.case-heading a span{font-size:1.5rem}
+.vista{position:relative;height:clamp(26rem,65svh,58rem);overflow:hidden}
+.case .portal img{object-position:50% 58%}
+.case figcaption{flex-wrap:wrap;gap:.4rem;font-size:.7rem;line-height:1.6}
+.case-grid{display:grid;grid-template-columns:4fr 7fr;gap:8%;padding-top:var(--gap)}
+.case dl{margin:0}
+.case dt{font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);border-top:1px solid var(--rule);padding-top:.8rem}
+.case dd{margin:.3rem 0 1.6rem}
+.case h2,.neighbors a{font:400 clamp(2.6rem,4.9vw,6rem)/1.06 Instrument,Georgia,serif;letter-spacing:-.03em;margin:0}
+.case p{font-size:clamp(1.05rem,1.45vw,1.6rem);line-height:1.55;max-width:43ch;margin:1.5rem 0 0}
+.material{grid-template-columns:6fr 5fr;align-items:center}
+.case .material figure{grid-column:auto}
+.material h2{margin-top:1rem}
+.fragment,.reference-frame{overflow:hidden;aspect-ratio:1.08;background:#e7e3da}
+.fragment img,.reference-frame img{display:block;width:100%;height:100%;object-fit:cover}
+.fragment img{transform:scale(1.75)}
+.comparison{width:min(95%,52rem);margin:var(--gap) auto 0}
+.reference-frame{aspect-ratio:1.42}
+.case-end{margin-top:var(--gap);align-items:center;padding:2rem 0}
+.case-end p{margin:0;font-size:.9rem;max-width:52ch}
+.neighbors{border-top:1px solid var(--rule);padding:clamp(2rem,5vw,5rem) 0;align-items:start}
+.neighbors a{display:grid;gap:.75rem;font-size:clamp(2rem,4vw,5rem);max-width:48%}
+.neighbors a:last-child{text-align:right}
+.neighbors a:hover{text-decoration-thickness:1px;text-underline-offset:5px}
+.neighbors .label{font: .75rem DM,Arial,sans-serif}
+@media(max-width:700px){
+  .case-heading,.case-end{flex-direction:column;align-items:start}
+  .case h1{font-size:14vw}
+  .case-heading{gap:.5rem;padding-bottom:1.5rem}
+  .case-heading a{font-size:.93rem}
+  .vista{height:49svh;min-height:20rem}
+  .case-grid{display:flex;flex-direction:column;gap:2rem}
+  .case dl{display:flex;flex-direction:column}
+  .case dd{margin-bottom:.7rem}
+  .case figcaption{display:grid}
+  .comparison{width:100%}
+  .neighbors a{font-size:clamp(1.5rem,6vw,2.6rem)}
+  .neighbors .label{font-size:.65rem;letter-spacing:.05em}
+}
+@media(prefers-reduced-motion:no-preference){
+ @supports (animation-timeline:view()){
+  .fragment img{animation:inspect linear both;animation-timeline:view()}
+  @keyframes inspect{from{transform:scale(1.82) translateY(2%)}to{transform:scale(1.65) translateY(-2%)}}
+  .reference-frame{animation:threshold linear both;animation-timeline:view();animation-range:entry 0% entry 95%}
+  @keyframes threshold{from{clip-path:inset(0 14%)}to{clip-path:inset(0)}}
+}
+}
+.case-end a{flex-shrink:0}

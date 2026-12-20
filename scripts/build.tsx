@@ -6,7 +6,14 @@ import { Shell } from '../src/pages/Shell'
 import { projects, plates, architecture, featured, validate, type Project } from '../src/content/catalog'
 import { projectPath, sectionPath, sections } from '../src/utils/routes'
 
+import { stories } from '../src/content/stories'
+
 validate(projects)
+for(const project of projects){
+  const story=stories[project.slug]
+  if(!story || (story.reference && !plates.has(story.reference.key)))
+    throw new Error('Missing narrative or reference for '+project.slug)
+}
 await build({
   publicDir: "review",
   build: { copyPublicDir:false, rollupOptions: {
@@ -57,7 +64,9 @@ function page(path:string,title:string,project?:Project){
   writeFileSync('dist'+path+'index.html',html)
   const previews = path==='/' ? featured : path==='/architecture/' ? architecture : []
   const media = previews.reduce((sum,p)=>sum+imageWeight(p,path==='/architecture/' && !plates.get(p.cover)!.collectionAsset ? 1600 : 720),0)
-  budget(path,Buffer.byteLength(html)+js+css+fonts+(project ? imageWeight(project,1600) : 0)+media,1000000)
+  const companion=project && path!=='/' && stories[project.slug].reference
+  const extra=companion ? readFileSync('dist/assets/'+plates.get(companion.key)!.file+'-720.webp').length : 0
+  budget(path,extra+Buffer.byteLength(html)+js+css+fonts+(project ? imageWeight(project,1600) : 0)+media,1000000)
 }
 page('/','Architecture & Interiors',projects[0])
 for(const name of sections) page(sectionPath(name),name)

@@ -2,7 +2,7 @@ import { Architecture } from './Architecture'
 import { Home } from './Home'
 import { Container, Heading, Link } from '../components/primitives'
 import type { Project } from '../content/catalog'
-import { ProjectCard } from '../features/projects/ProjectCard'
+import { ProjectStudy } from '../features/projects/ProjectStudy'
 import { sectionPath, sections } from '../utils/routes'
 
 export function Shell({path, title, project}: {path:string, title:string, project?:Project}) {
@@ -18,12 +18,12 @@ export function Shell({path, title, project}: {path:string, title:string, projec
       <details><summary id="toggle">Menu</summary>{navigation}</details>
     </header>
     <main id="main" tabIndex={-1}>
-      {path === '/' ? <Home/> : path === '/architecture/' ? <Architecture/> : project ? <ProjectCard project={project} detail={path !== '/'}/> :
+      {path === '/' ? <Home/> : path === '/architecture/' ? <Architecture/> : project ? <ProjectStudy project={project}/> :
         <section><Heading label="Page in preparation" title={title}/>
           <p>This section is unfinished.</p><Link className="action" href="/">Return to index ↗</Link>
         </section>}
     </main>
     <footer><span>FORM · Provisional studio</span>
-      <span>{path === '/' || path === '/architecture/' ? 'Concept studies' : 'Unfinished page'}</span></footer>
+      <span>{path === '/' || path === '/architecture/' || project ? 'Concept studies' : 'Unfinished page'}</span></footer>
   </Container>
 }
