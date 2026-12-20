@@ -9,7 +9,7 @@ function mount() {
   const {signal} = controller
   mountThresholds(signal)
   mountCollection(signal)
-  const menu = document.querySelector('details')!
+  const menu = document.querySelector<HTMLDetailsElement>('header details')!
   menu.addEventListener('focusout',event=>{
     if(event.relatedTarget instanceof Node && !menu.contains(event.relatedTarget)) menu.open=false
   },{signal})

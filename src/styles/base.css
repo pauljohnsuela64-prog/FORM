@@ -1,5 +1,6 @@
 @import '../motion/interaction.css';
 @import './study.css';
+@import './interiors.css';
 @font-face{font-family:DM;src:url(/assets/dm-sans.woff2);font-display:swap}
 @font-face{font-family:Instrument;src:url(/assets/instrument-serif.woff2);font-display:swap}
 :root{

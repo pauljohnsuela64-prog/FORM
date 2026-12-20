@@ -8,7 +8,10 @@ import { projectPath, sectionPath, sections } from '../src/utils/routes'
 
 import { stories } from '../src/content/stories'
 
+import { interiors, validateRooms } from '../src/content/rooms'
+
 validate(projects)
+validateRooms()
 for(const project of projects){
   const story=stories[project.slug]
   if(!story || (story.reference && !plates.has(story.reference.key)))
@@ -52,6 +55,10 @@ for(const {file,collectionAsset} of plates.values()){
   budget('Desktop plate', wide,600000)
 
 }
+const sittingSmall=copy('sitting-720.webp','assets/interiors/')
+const sittingWide=copy('sitting-1600.webp','assets/interiors/')
+budget('Interior mobile',sittingSmall,350000)
+budget('Interior desktop',sittingWide,600000)
 function page(path:string,title:string,project?:Project){
   const html = '<!doctype html>'+renderToStaticMarkup(
     <html lang="en"><head>
@@ -62,11 +69,11 @@ function page(path:string,title:string,project?:Project){
     </head><body><Shell path={path} title={title} project={project}/></body></html>)
   mkdirSync('dist'+path,{recursive:true})
   writeFileSync('dist'+path+'index.html',html)
-  const previews = path==='/' ? featured : path==='/architecture/' ? architecture : []
+  const previews = path==='/' ? featured : path==='/architecture/' ? architecture : path==='/interiors/' ? interiors : []
   const media = previews.reduce((sum,p)=>sum+imageWeight(p,path==='/architecture/' && !plates.get(p.cover)!.collectionAsset ? 1600 : 720),0)
   const companion=project && path!=='/' && stories[project.slug].reference
   const extra=companion ? readFileSync('dist/assets/'+plates.get(companion.key)!.file+'-720.webp').length : 0
-  budget(path,extra+Buffer.byteLength(html)+js+css+fonts+(project ? imageWeight(project,1600) : 0)+media,1000000)
+  budget(path,(path==='/interiors/' ? Math.max(sittingSmall,sittingWide) : 0)+extra+Buffer.byteLength(html)+js+css+fonts+(project ? imageWeight(project,1600) : 0)+media,1000000)
 }
 page('/','Architecture & Interiors',projects[0])
 for(const name of sections) page(sectionPath(name),name)

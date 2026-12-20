@@ -1,5 +1,5 @@
-# FORM · Phase 05
-An architecture and interiors studio foundation. Studio and sample project are fictional. Phase 01 Hybrid D was selected and published at 4254e2e. Phase 04 published. Review the [Phase 05 case studies and evidence](docs/phase-05.md) before publication.
+# FORM · Phase 06
+An architecture and interiors studio foundation. Studio and sample project are fictional. Phase 01 Hybrid D was selected and published at 4254e2e. Phase 05 published. Review /interiors/ and [Phase 06 evidence](docs/phase-06.md) before publication.
 
 ## Local review
 Use Node 24, npm and Chrome. From C:/FORM run `npm ci`, then `npm run check`. The check chains Oxlint, strict TypeScript, Node unit tests, a static production build with size limits and Playwright smoke tests. Local tests use installed Chrome. CI installs Chromium. The tests use port 4317 and write ignored screenshots under .artifacts/.

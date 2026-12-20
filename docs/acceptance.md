@@ -55,10 +55,20 @@ Publication remains a separate action. Phase 04 stays blocked until publication 
 - [ ] Recheck homepage Thresholds, physical scrolling and the measurements in docs/phase-04.md.
 - [ ] Record owner acceptance. Verify publication separately before Phase 05.
 
-## Phase 05 · Owner review
-- [ ] Open /projects/house-of-light/ and /projects/grove-house/ at 320, 375, 768 and 1440px. Check entry, image focus, text contrast, spacing and captions.
-- [ ] Read all six studies. Verify fictional disclosures, proposed materials and photo credits. Check that Morning Room and Arc Pavilion omit the extra image cleanly.
-- [ ] Activate Read the study, Previous and Next by keyboard and touch. Check the 06 ↔ 01 wrap and focus visibility at 200% zoom.
-- [ ] Start from /architecture/?category=pavilions, open Shadow Court and use browser Back. Confirm the filter and count. Check Forward, direct links and the homepage Thresholds controls.
-- [ ] Try reduced motion, JavaScript off, a slow connection and real-device scrolling. Review screen-reader order and labels.
-- [ ] Review npm run check and docs/phase-05.md. Record approval before publication. Verify publication before Phase 06.
+## Phase 05 · Owner confirmed 13/13, published at f67f69f
+- [x] Open /projects/house-of-light/ and /projects/grove-house/ at 320, 375, 768 and 1440px. Check entry, image focus, text contrast, spacing and captions.
+- [x] Read all six studies. Verify fictional disclosures, proposed materials and photo credits. Check that Morning Room and Arc Pavilion omit the extra image cleanly.
+- [x] Activate Read the study, Previous and Next by keyboard and touch. Check the 06 ↔ 01 wrap and focus visibility at 200% zoom.
+- [x] Start from /architecture/?category=pavilions, open Shadow Court and use browser Back. Confirm the filter and count. Check Forward, direct links and the homepage Thresholds controls.
+- [x] Try reduced motion, JavaScript off, a slow connection and real-device scrolling. Review screen-reader order and labels.
+- [x] Review npm run check and docs/phase-05.md. Record approval before publication. Verify publication before Phase 06.
+
+## Phase 06 · Owner review
+- [ ] Review /interiors/ at 320, 375, 768 and 1440 CSS pixels. Check the aperture, typography, image crops and credits.
+- [ ] Use all three room links by touch and keyboard. Confirm focus, bookmarkable room fragments and Back/Forward behavior.
+- [ ] Open and close both material notes in every room. Check proposed finishes, visible labels and reading order.
+- [ ] Follow Material study and Interior study back to the same room. Follow each Related link.
+- [ ] Verify House of Light opens the same project from Architecture and Interiors. Recheck collection filters and homepage Thresholds.
+- [ ] Test reduced motion, JavaScript off, slow image loading, 200% zoom and screen-reader navigation.
+- [ ] Check scrolling and tap targets on physical devices. Confirm fictional status and independent references.
+- [ ] Review local measurements, record approval and verify separate publication before Phase 07.

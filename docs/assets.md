@@ -26,3 +26,7 @@ CDN WebP derivatives at 480, 720 and 1600 pixels wide. a1 and a2 use centered 5:
 
 ## Phase 05 · 2026-12-20
 No new media. The opening and close view share one licensed file per study and use CSS focal crops. Credits follow both figures. The additional photographs are independent visual references drawn from the license entries above. House of Light pairs with 4 (EZcurtain Life), Timber Fold with a2 (Thierry Lemaitre), Shadow Court with a5 (Flipboard), and Grove House with 3 (Ryunosuke Kikuno). Morning Room and Arc Pavilion use only their own cover. No association between photographed sites or studio authorship is implied. Recheck rights before public deployment.
+
+## Phase 06 · 2026-12-20
+[GoodLifeConstruction — living room](https://unsplash.com/photos/modern-living-room-with-minimalist-furniture-and-decor-e0oJLc5FYsg) was marked free under the [Unsplash License](https://unsplash.com/license) on review. [Image source](https://images.unsplash.com/photo-1771888703723-01d85da1dae1). Local assets/interiors/sitting-{720,1600}.webp use the source CDN at those widths, quality 75. CSS crops to the viewport. The opening caption credits the account. This independent image establishes the atmosphere and makes no claim about the fictional buildings. Verify any additional property or artwork permissions before public deployment.
+Room sections reuse credited 720px plates 0, 4 and 3. The six proposed finish colours are CSS illustrations, not manufacturer samples. Existing local type licenses are unchanged.
