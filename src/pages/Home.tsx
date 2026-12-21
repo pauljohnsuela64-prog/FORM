@@ -61,7 +61,7 @@ export function Home(){
       <h2>From street to table.</h2>
       <p>FORM is a proposed architecture and interiors studio. Our starting point is a daily ritual. Where do you pause on arriving home? Where does the morning sun fall as you sit down to eat?</p>
       <a className="action consult" href="/inquiry/">Discuss a consultation ↗</a>
-      <small>Inquiry page in preparation</small>
+      <small>Fictional studio · Local demo</small>
     </section>
   </div>
 }

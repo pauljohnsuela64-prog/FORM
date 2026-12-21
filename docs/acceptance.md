@@ -98,15 +98,29 @@ Run `npm run dev` and use the local URL printed by Vite.
 - [x] Disable JavaScript. Check links, the unfiltered collection, room notes and both comparison drawings.
 - [x] Review Phase 08 evidence and physical device smoothness before approval. Publication requires separate authorization.
 
-## Phase 09 · Owner review pending
+## Phase 09 · Owner confirmed 9/9 · published at 4459963
 From C:/FORM run `npm run dev`. Open the printed URL and select Studio.
 
-- [ ] Review Studio, Services and Team at 320, 375, 768 and 1440 px. Check the opening image, readable line lengths and spacing at 200% zoom.
-- [ ] Approve the fictional studio voice and the three steps from site observation to joint detailing.
-- [ ] Check each service description and its corresponding study. Verify all inquiry links say that the destination is in preparation.
-- [ ] Approve the three fictional names, roles and window seat profiles. Confirm there is no implication of real employment, credentials or commissions.
-- [ ] Check each photo credit against docs/assets.md. Confirm the photographs read as references.
-- [ ] Use Tab, Shift+Tab and Enter to move through the practice links and main menu. Check visible focus and screen reader heading order.
-- [ ] Test touch navigation, Back and Forward on a phone. Inspect the doorway reveal and scroll in both directions.
-- [ ] Disable JavaScript and repeat navigation. Enable reduced motion and check that photographs remain visible without movement.
-- [ ] Revisit Thresholds, filtered work, a project plan and its comparison controls. Review performance evidence before authorizing publication.
+- [x] Review Studio, Services and Team at 320, 375, 768 and 1440 px. Check the opening image, readable line lengths and spacing at 200% zoom.
+- [x] Approve the fictional studio voice and the three steps from site observation to joint detailing.
+- [x] Check each service description and its corresponding study. Verify all inquiry links say that the destination is in preparation.
+- [x] Approve the three fictional names, roles and window seat profiles. Confirm there is no implication of real employment, credentials or commissions.
+- [x] Check each photo credit against docs/assets.md. Confirm the photographs read as references.
+- [x] Use Tab, Shift+Tab and Enter to move through the practice links and main menu. Check visible focus and screen reader heading order.
+- [x] Test touch navigation, Back and Forward on a phone. Inspect the doorway reveal and scroll in both directions.
+- [x] Disable JavaScript and repeat navigation. Enable reduced motion and check that photographs remain visible without movement.
+- [x] Revisit Thresholds, filtered work, a project plan and its comparison controls. Review performance evidence before authorizing publication.
+
+## Phase 10 · Owner review pending
+Run `npm run dev` from C:/FORM and open the printed local address. Use only invented examples such as River and river@example.com.
+
+- [ ] Open Inquiry from the homepage, all three services and a project. Verify the fictional demo notice and absence of delivery promises.
+- [ ] Review layout at 320, 375, 768 and 1440 px and 200% zoom. Check keyboard order and visible focus.
+- [ ] Review blank answers. Confirm the error count, first invalid focus and associated text. Check spaces, malformed addresses and non-example.com domains.
+- [ ] Complete the seven controls. Review the selectable draft, edit scope and confirm the remaining choices persist. Try leaving preferences empty and parameters undecided.
+- [ ] On a phone, test touch selection, editing and scrolling with the keyboard open. Repeat with reduced motion and screen reader feedback.
+- [ ] Choose Discard draft, then Keep editing. Confirm the answers survive. Discard again and clear them.
+- [ ] Finish the demo. Verify no booking or delivery claim, cleared answers and a blank restart. Leave and return with browser Back.
+- [ ] Disable JavaScript. Verify worksheet instructions, editable controls and native navigation without a submit action.
+- [ ] Inspect Network and Storage during review, editing and completion. Confirm no answer requests, saved draft or URL values.
+- [ ] Review local budgets and regression evidence before approval. Phase 11 requires separate publication.

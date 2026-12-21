@@ -1,5 +1,5 @@
 # FORM roadmap
-Phase 02 published at 3a0990a. Phase 03 accepted (12/12). Phase 03 published at 67fc703. Phase 04 published at 7efc5c0. Phase 05 published at f67f69f. Phase 06 published at a51f62d. Phase 07 accepted (15/15) and published at c622ca8. Phase 08 accepted (11/11) and published at 6633842. Phase 09 awaits owner acceptance and publication. Phase 10 blocked until both pass.
+Phase 02 published at 3a0990a. Phase 03 accepted (12/12). Phase 03 published at 67fc703. Phase 04 published at 7efc5c0. Phase 05 published at f67f69f. Phase 06 published at a51f62d. Phase 07 accepted (15/15) and published at c622ca8. Phase 08 accepted (11/11) and published at 6633842. Phase 09 accepted (9/9) and published at 4459963. Phase 10 local demo awaits owner acceptance and publication. Phase 11 blocked until both pass.
 Each phase requires recorded evidence and manual acceptance before advancing. Apply accessibility, performance and rights checks throughout. Later audits consolidate the results.
 
 | Phase | Scope | Exit evidence |
@@ -14,7 +14,7 @@ Each phase requires recorded evidence and manual acceptance before advancing. Ap
 | 07 | Interactive floor plans and before/after comparisons | All markers and list links agree. Compare by keyboard, tap and drag. Static alternatives convey both states. |
 | 08 | Advanced motion and page transitions | Profile one signature scene. Test reverse, resize, history, interruption and reduced motion. Remove effects exceeding budgets. |
 | 09 | Studio, services and team pages | Three linked pages use approved copy, credits and bios. Each service leads to work and inquiry. |
-| 10 | Client inquiry and consultation system | Confirm delivery model. Exercise validation, valid draft, cancellation and missing email app. No unintended transmission. |
+| 10 | Client inquiry and consultation system | Local demo only. Exercise validation, review, editing, cancellation and clearing. Selectable draft works without a mail app. No transmission. |
 | 11 | Mobile optimization and accessibility | Complete acceptance matrix including real touch and screen reader. Resolve known AA failures. |
 | 12 | Performance, SEO and testing | Pass budgets and regression suite. Verify titles, descriptions, canonicals, share previews, sitemap, robots and 404 on production output. |
 | 13 | Deployment and v1.0.0 release | Approve free hosting, rights and rollback rehearsal. Obtain explicit publication and Git approvals. Verify HTTPS, deep links, inquiry and release record. |

@@ -33,7 +33,7 @@ export function Practice({page,title}:{page:PracticePage,title:string}){
             <p>{entry.text}</p>
             {study && <div className="practice-links">
               <Link href={projectPath(study.slug)}>{study.title} ↗</Link>
-              <Link href="/inquiry/" aria-label={entry.title+' inquiry (in preparation)'}>Inquiry (in preparation) ↗</Link>
+              <Link href="/inquiry/" aria-label={entry.title+' consultation demo'}>Consultation demo ↗</Link>
             </div>}
           </div>
         </article>
