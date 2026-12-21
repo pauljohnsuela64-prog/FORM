@@ -33,7 +33,7 @@ test('practice navigation works by keyboard without scripts',async({browser,base
   await page.close()
 })
 
-test('every service connects a matching study and the pending inquiry page',async({page})=>{
+test('every service connects a matching study and the local inquiry demo',async({page})=>{
   for(const [i,title] of ['House of Light','Morning Room','Timber Fold'].entries()){
     await page.goto('/services/')
     const service=page.locator('article').nth(i)

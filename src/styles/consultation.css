@@ -1,0 +1,39 @@
+.consultation{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:7vw;align-items:start}
+.consultation h1{font-size:clamp(3rem,7.5vw,8rem)}
+.consultation p{max-width:47ch;line-height:1.65}
+.consultation aside p:first-of-type{font:400 clamp(1.65rem,2.5vw,3rem)/1.15 Instrument,Georgia,serif;max-width:26ch}
+.apertures{width:80%;height:clamp(8rem,15vw,16rem);border-bottom:1px solid var(--accent);display:grid;place-items:end center;margin-block:3rem;background:linear-gradient(115deg,transparent 48%,#ded6c8 48%,#eee9df 77%,transparent 77%)}
+.apertures i{grid-area:1/1;border:1px solid var(--accent);border-bottom:none;width:72%;height:100%;border-radius:50% 50% 0 0 / 54% 54% 0 0}
+.apertures i:nth-child(2){width:55%;height:86%}
+.apertures i:nth-child(3){width:38%;height:72%}
+.apertures i:last-child{width:21%;height:58%;background:var(--ink);border:0}
+.brief{min-width:0}
+.brief h2{font:400 clamp(2.5rem,4.4vw,5rem)/1.05 Instrument,Georgia,serif;letter-spacing:-.03em;margin:0}
+.brief fieldset{margin:2rem 0 0;border:0;padding:0;min-width:0}
+.brief legend{width:100%;border-top:1px solid var(--rule);padding:1.2rem 0 0;color:var(--accent);font-size:.78rem;text-transform:uppercase;letter-spacing:.11em}
+.brief-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space)}
+.brief label,.brief small,.brief span{display:block}
+.brief label{margin:1.35rem 0 .5rem}
+.brief small,.brief span{font-size:.85rem;margin-top:.5rem}
+.brief span:empty{display:none}
+.brief :is(input,select,textarea){width:100%;min-height:48px;display:block;padding:.75rem;border-radius:0;border:1px solid #887f72;background:#fcfbf8;color:inherit;font:inherit;resize:vertical}
+.brief [aria-invalid=true]{border:2px solid #8c3120}
+.brief span,#issues{color:#8c3120}
+.brief :is(h2,input,textarea,select){scroll-margin:5rem}
+.brief button{margin-top:1.75rem;border-bottom:1px solid var(--accent);color:var(--accent)}
+.brief-actions{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.brief :is(#preview,#finish,#restart){background:var(--ink);color:var(--paper);padding:1rem 2rem;justify-content:center;border:0}
+.brief :is(#preview,#finish,#restart):hover{background:var(--accent)}
+#discard{display:flex}
+@media(max-width:60rem){
+  .consultation{grid-template-columns:minmax(0,1fr);gap:3rem}
+  .consultation aside{position:relative}
+  .apertures{position:absolute;width:30%;right:0;top:15%;height:60%;margin:0}
+  .consultation aside p{width:60%}
+}
+@media(max-width:42rem){
+  .brief-pair{grid-template-columns:minmax(0,1fr);gap:0}
+  .apertures{display:none}
+  .consultation aside p{width:auto}
+  .brief #preview{width:100%}
+}

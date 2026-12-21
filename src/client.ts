@@ -1,3 +1,5 @@
+import './styles/consultation.css'
+import { mountConsultation } from './features/consultation'
 import './styles/base.css'
 import './styles/home.css'
 import './styles/architecture.css'
@@ -11,6 +13,7 @@ function mount() {
   mountThresholds(signal)
   mountCollection(signal)
   mountComparison(signal)
+  mountConsultation(signal)
   const menu = document.querySelector<HTMLDetailsElement>('header details')!
   menu.addEventListener('focusout',event=>{
     if(event.relatedTarget instanceof Node && !menu.contains(event.relatedTarget)) menu.open=false

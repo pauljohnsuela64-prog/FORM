@@ -42,3 +42,6 @@ The three opening images reuse previously documented [Unsplash License](https://
 - Team uses the timber room by Ryunosuke Kikuno, review/assets/3-*.webp. The alt text describes the dark openings visible in the crop.
 
 Each caption names the photographer or publishing account and Unsplash. The images illustrate design ideas. FORM claims no authorship of the buildings. Profiles and names are original fictional copy pending approval. No portraits, additional media or fonts.
+
+## Phase 10 · 2026-12-21
+The nested doorway illustration is original CSS geometry in src/styles/consultation.css. No new image, font, external resource or license. Screenshots contain synthetic test fixtures only.

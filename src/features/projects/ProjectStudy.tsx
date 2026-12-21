@@ -70,6 +70,7 @@ export function ProjectStudy({project}: {project: Project}) {
     <div className="case-end">
       <div>
         <a href="/architecture/">Architecture collection ↗</a>
+        <a href="/inquiry/">Consultation demo ↗</a>
         {project.disciplines.includes('Interiors') &&
           <a className="interior-return" href={'/interiors/#'+project.slug}>Interior study ↗</a>}
       </div>

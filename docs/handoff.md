@@ -1,12 +1,12 @@
 ## Updated
-- 2026-12-21 | FORM feat/form-phase-09 | base 6633842 | uncommitted
+- 2026-12-21 | FORM feat/form-phase-10 | base 4459963 | uncommitted
 ## Objective
-- Phase 08 published through PR #8 with 44 tests and 11 owner checks passed. Phase 09 Studio, Services and Team only.
+- Phase 09 published with 50 tests and 9 owner checks passed. Phase 10 consultation is a fictional local demo only.
 ## Completed and verified
-- Three static practice pages, three scopes linked to studies and unfinished inquiry, three fictional profiles. npm run check passed lint, strict types, production budgets, 6 unit and 44 browser tests. New routes measured 6.4–13.3 ms median p95. Largest estimate 887455 B.
+- Questionnaire, editable draft, discard, clear and completion. No email app, recipient, data transmission or answer storage. Script-free worksheet. All 57 tests, lint, strict types, production build and budgets passed. Largest estimate 888820 B. Consultation median p95 12.3 ms mobile and 6.2 ms desktop.
 ## Current state / blockers
-- Awaiting owner review of draft copy, fictional biographies, photography and device behavior. Remote CI, physical touch, screen readers and other engines unverified. Browser transition checks sensitive to concurrent load.
+- Awaiting owner acceptance. Regression frame intervals slower than fresh baseline but within target. Remote CI, physical touch, screen reader and other engines unverified.
 ## Next action
-- Review docs/acceptance.md and local screenshots. No Git publication before approval. Phase 10 blocked until acceptance and publication.
+- Review docs/acceptance.md and screenshots using only invented data. No Git publication without approval. Phase 11 blocked until acceptance and publication.
 ## Relevant files or references
-- C:/FORM/docs/phase-09.md, docs/assets.md, src/content/practice.ts, src/pages/Practice.tsx, src/styles/practice.css, tests/practice.spec.ts, .artifacts/
+- C:/FORM/docs/phase-10.md, src/pages/Consultation.tsx, src/features/consultation.ts, src/styles/consultation.css, tests/consultation.spec.ts and .artifacts/

@@ -35,5 +35,8 @@ All six projects include plans and illustrative before/after views. Interiors li
 ## Phase 08 · 2026-12-21 · Published at 6633842
 Native page transitions, reversible photographic motion, keyboard feedback and Thresholds retry handling. See [Phase 08](phase-08.md). Owner confirmed 11/11 checks. All 44 automated tests passed.
 
-## Phase 09 · 2026-12-21 · Owner review pending
-Studio narrative, three service scopes linked to studies and three fictional profiles. Inquiry remains in preparation. See [Phase 09 evidence](phase-09.md). Phase 10 requires acceptance and publication.
+## Phase 09 · 2026-12-21 · Published at 4459963
+Studio narrative, three service scopes linked to studies and three fictional profiles. Inquiry remains in preparation. See [Phase 09 evidence](phase-09.md). Owner confirmed 9/9 checks and 50 automated tests passed.
+
+## Phase 10 · 2026-12-21 · Owner review pending
+Local demonstration with editable review, discard confirmation, explicit clearing and a script-free worksheet. No external delivery. See [Phase 10](phase-10.md). Phase 11 requires owner acceptance and Phase 10 publication.
