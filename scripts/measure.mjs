@@ -1,7 +1,7 @@
 import { preview } from 'vite'
 import { chromium } from '@playwright/test'
 const route=process.argv[2] || '/'
-if(!['/','/architecture/','/interiors/'].includes(route) && !/^\/projects\/[a-z0-9-]+\/$/.test(route)) throw new Error('Unknown benchmark route')
+if(!['/','/architecture/','/interiors/','/studio/','/services/','/team/'].includes(route) && !/^\/projects\/[a-z0-9-]+\/$/.test(route)) throw new Error('Unknown benchmark route')
 const server=await preview({preview:{host:'127.0.0.1',port:4359,strictPort:true}})
 const browser=await chromium.launch({channel:'chrome'})
 try {

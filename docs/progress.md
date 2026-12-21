@@ -32,5 +32,8 @@ Three room studies and six material notes integrated with existing projects. All
 ## Phase 07 · 2026-12-20 · Published at c622ca8
 All six projects include plans and illustrative before/after views. Interiors link directly to #plan. Lint, TypeScript, 39 tests and all size budgets passed locally. See [Phase 07](phase-07.md). Owner confirmed all 15 checks passed.
 
-## Phase 08 · 2026-12-21 · Owner review pending
-Native page transitions, reversible photographic motion, keyboard feedback and Thresholds retry handling. See [Phase 08](phase-08.md). Phase 09 requires owner acceptance and Phase 08 publication.
+## Phase 08 · 2026-12-21 · Published at 6633842
+Native page transitions, reversible photographic motion, keyboard feedback and Thresholds retry handling. See [Phase 08](phase-08.md). Owner confirmed 11/11 checks. All 44 automated tests passed.
+
+## Phase 09 · 2026-12-21 · Owner review pending
+Studio narrative, three service scopes linked to studies and three fictional profiles. Inquiry remains in preparation. See [Phase 09 evidence](phase-09.md). Phase 10 requires acceptance and publication.

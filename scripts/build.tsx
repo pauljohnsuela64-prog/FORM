@@ -1,3 +1,4 @@
+import { practice } from '../src/content/practice'
 import { build } from 'vite'
 import { renderToStaticMarkup } from 'react-dom/server'
 import { mkdirSync, readFileSync, writeFileSync, copyFileSync } from 'node:fs'
@@ -45,7 +46,7 @@ for(const font of ['dm-sans','instrument-serif']){
   copy(font+'.txt')
 }
 budget('Fonts',fonts,100000)
-function imageWeight(project:Project, width:number){
+function imageWeight(project:Pick<Project,'cover'>, width:number){
   return readFileSync('dist/assets/'+plates.get(project.cover)!.file+'-'+width+'.webp').length
 }
 for(const {file,collectionAsset} of plates.values()){
@@ -75,7 +76,8 @@ function page(path:string,title:string,project?:Project){
   const media = previews.reduce((sum,p)=>sum+imageWeight(p,path==='/architecture/' && !plates.get(p.cover)!.collectionAsset ? 1600 : 720),0)
   const companion=project && path!=='/' && stories[project.slug].reference
   const extra=companion ? readFileSync('dist/assets/'+plates.get(companion.key)!.file+'-720.webp').length : 0
-  budget(path,(path==='/interiors/' ? Math.max(sittingSmall,sittingWide) : 0)+extra+Buffer.byteLength(html)+js+css+fonts+(project ? imageWeight(project,1600) : 0)+media,1000000)
+  const opening=practice[path]
+  budget(path,(opening ? imageWeight(opening,1600) : 0)+(path==='/interiors/' ? Math.max(sittingSmall,sittingWide) : 0)+extra+Buffer.byteLength(html)+js+css+fonts+(project ? imageWeight(project,1600) : 0)+media,1000000)
 }
 page('/','Architecture & Interiors',projects[0])
 for(const name of sections) page(sectionPath(name),name)

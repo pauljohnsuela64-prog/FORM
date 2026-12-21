@@ -33,3 +33,12 @@ Room sections reuse credited 720px plates 0, 4 and 3. The six proposed finish co
 
 ## Phase 07 · 2026-12-20
 Original inline SVG schematics in src/content/plans.ts and src/features/projects/SpatialStudy.tsx, with two original states per project in src/features/projects/Drawing.tsx. Six fictional layouts, unscaled, for design discussion only. Each pair uses a common viewpoint and geometry. No documentary before/after photography, external assets or new font files. Existing photographs retain their independent credits.
+
+## Phase 09 · 2026-12-21
+The three opening images reuse previously documented [Unsplash License](https://unsplash.com/license) references at 720 and 1600 px. See the source and CDN links above for each account.
+
+- Studio uses the white arch by Flipboard, assets/architecture/a5-*.webp.
+- Services uses the concrete wall by Julia Taubitz, assets/architecture/a1-*.webp.
+- Team uses the timber room by Ryunosuke Kikuno, review/assets/3-*.webp. The alt text describes the dark openings visible in the crop.
+
+Each caption names the photographer or publishing account and Unsplash. The images illustrate design ideas. FORM claims no authorship of the buildings. Profiles and names are original fictional copy pending approval. No portraits, additional media or fonts.

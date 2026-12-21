@@ -1,0 +1,25 @@
+main:has(.practice){display:block}
+.practice-opening,.practice article{display:grid;gap:var(--space)}
+.practice-opening{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center}
+.practice-opening figure{grid-column:auto}
+.practice figcaption{font-size:.68rem}
+.practice p{margin:0;max-width:46ch}
+.practice :where(.practice-lead,h2,h3){font:400 clamp(2.15rem,3.8vw,4.8rem)/1.05 Instrument,Georgia,serif;letter-spacing:-.03em;margin:0}
+.practice .practice-lead{max-width:17ch;margin:clamp(2rem,5vw,5rem) 0 1.2rem}
+.practice nav,.practice-links{display:flex;flex-wrap:wrap;justify-content:start;gap:.5rem var(--space);margin-top:1.5rem}
+.practice a{gap:1.4rem;color:var(--accent);border-bottom:1px solid var(--accent)}
+.practice section{margin-top:clamp(4rem,9vw,10rem)}
+.practice h2{font-size:clamp(3rem,6vw,7rem);margin-bottom:var(--space)}
+.practice article{grid-template-columns:3fr 4fr 5fr;border-top:1px solid var(--rule);padding-block:clamp(2rem,4vw,5rem)}
+.practice article .label{padding-top:.5rem}
+.practice-links{font-size:.9rem}
+@media(max-width:56rem){
+  .practice-opening{grid-template-columns:1fr 1fr}
+  .practice article{grid-template-columns:2fr 3fr}
+  .practice article .label{grid-column:1/-1}
+}
+@media(max-width:42rem){
+  .practice-opening,.practice article{grid-template-columns:minmax(0,1fr)}
+  .practice-opening figure{margin-top:1.5rem}
+  .practice .vista{height:clamp(18rem,100vw,28rem)}
+}
