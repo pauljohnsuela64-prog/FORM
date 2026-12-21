@@ -19,7 +19,7 @@ export interface Project {
 export const plates = new Map<string, Plate>([
   ['facade', {file: '0', alt: 'Illuminated garden behind a dark gate at dusk', credit: 'nad Assa'}],
   ['interior',{file:'4',alt:'Daylight through full-height curtains beside a pale sofa',credit:'EZcurtain Life'}],
-  ['detail',{file:'3',alt:'A linear ceiling light in a timber room',credit:'Ryunosuke Kikuno'}],
+  ['detail',{file:'3',alt:'Narrow dark openings in a timber-lined room',credit:'Ryunosuke Kikuno'}],
   ['court',{file:'a1',alt:'A wedge of sky above a deeply recessed concrete wall',credit:'Julia Taubitz',collectionAsset:true}],
   ['grove',{file:'a2',alt:'A glazed timber gable among trees and fallen leaves',credit:'Thierry Lemaitre',collectionAsset:true}],
   ['arc',{file:'a5',alt:'Curved white ribs meeting in a high arch',credit:'Flipboard',collectionAsset:true}]

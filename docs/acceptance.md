@@ -83,17 +83,30 @@ Publication remains a separate action. Phase 04 stays blocked until publication 
 - [x] Verify the interiors return link, architecture filters, previous/next navigation and homepage Thresholds.
 - [x] Review local performance and approve Phase 07 before publication. Verify publication before starting Phase 08.
 
-## Phase 08 · Owner review pending
+## Phase 08 · Owner confirmed 11/11 · published at 6633842
 Run `npm run dev` and use the local URL printed by Vite.
 
-- [ ] At 320, 375, 768 and 1440 px inspect text, image edges and focus rings throughout the site. Repeat at 200% zoom.
-- [ ] Open the homepage directly. Rapidly switch Facade → Interior → Detail → Facade, including during the opening. Check the caption, locator, credit and photo agree.
-- [ ] Block an uncached plate request. Verify the previous view remains intact and retry succeeds once unblocked.
-- [ ] Scroll down and reverse through the hero, works, interiors and project photographs. Resize mid-scroll. Check for clipping, jumps or sticky scrolling.
-- [ ] Open a filtered architecture card, then immediately use Back and Forward. Verify the URL, selection and native navigation survive interruption.
-- [ ] Check the single doorway reveal between pages in supporting browsers. Verify direct links, hash targets and normal navigation elsewhere.
-- [ ] Tab and press Enter through cards, room links and adjacent studies. Confirm visible focus and readable labels with a screen reader.
-- [ ] On a phone, tap a plan hotspot and drag the comparison. Check vertical scrolling. On desktop use arrows, Home and End.
-- [ ] Toggle reduced motion mid-scene and reload. Verify no decorative movement, with full content and working controls.
-- [ ] Disable JavaScript. Check links, the unfiltered collection, room notes and both comparison drawings.
-- [ ] Review Phase 08 evidence and physical device smoothness before approval. Publication requires separate authorization.
+- [x] At 320, 375, 768 and 1440 px inspect text, image edges and focus rings throughout the site. Repeat at 200% zoom.
+- [x] Open the homepage directly. Rapidly switch Facade → Interior → Detail → Facade, including during the opening. Check the caption, locator, credit and photo agree.
+- [x] Block an uncached plate request. Verify the previous view remains intact and retry succeeds once unblocked.
+- [x] Scroll down and reverse through the hero, works, interiors and project photographs. Resize mid-scroll. Check for clipping, jumps or sticky scrolling.
+- [x] Open a filtered architecture card, then immediately use Back and Forward. Verify the URL, selection and native navigation survive interruption.
+- [x] Check the single doorway reveal between pages in supporting browsers. Verify direct links, hash targets and normal navigation elsewhere.
+- [x] Tab and press Enter through cards, room links and adjacent studies. Confirm visible focus and readable labels with a screen reader.
+- [x] On a phone, tap a plan hotspot and drag the comparison. Check vertical scrolling. On desktop use arrows, Home and End.
+- [x] Toggle reduced motion mid-scene and reload. Verify no decorative movement, with full content and working controls.
+- [x] Disable JavaScript. Check links, the unfiltered collection, room notes and both comparison drawings.
+- [x] Review Phase 08 evidence and physical device smoothness before approval. Publication requires separate authorization.
+
+## Phase 09 · Owner review pending
+From C:/FORM run `npm run dev`. Open the printed URL and select Studio.
+
+- [ ] Review Studio, Services and Team at 320, 375, 768 and 1440 px. Check the opening image, readable line lengths and spacing at 200% zoom.
+- [ ] Approve the fictional studio voice and the three steps from site observation to joint detailing.
+- [ ] Check each service description and its corresponding study. Verify all inquiry links say that the destination is in preparation.
+- [ ] Approve the three fictional names, roles and window seat profiles. Confirm there is no implication of real employment, credentials or commissions.
+- [ ] Check each photo credit against docs/assets.md. Confirm the photographs read as references.
+- [ ] Use Tab, Shift+Tab and Enter to move through the practice links and main menu. Check visible focus and screen reader heading order.
+- [ ] Test touch navigation, Back and Forward on a phone. Inspect the doorway reveal and scroll in both directions.
+- [ ] Disable JavaScript and repeat navigation. Enable reduced motion and check that photographs remain visible without movement.
+- [ ] Revisit Thresholds, filtered work, a project plan and its comparison controls. Review performance evidence before authorizing publication.
