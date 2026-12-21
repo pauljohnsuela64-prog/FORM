@@ -1,12 +1,12 @@
 ## Updated
-- 2026-12-20 | FORM feat/form-phase-07 | base a51f62d | uncommitted
+- 2026-12-21 | FORM feat/form-phase-08 | base c622ca8 | uncommitted
 ## Objective
-- Phase 06 merged via PR #6. Phase 07 conceptual plans and illustrative comparisons only.
+- Phase 07 published via PR #7, 39 automated and 15 owner checks passed. Phase 08 advanced motion and page transitions only.
 ## Completed and verified
-- Six SVG plans with 18 linked zones and six aligned original drawing pairs. npm run check passed 6 unit and 33 browser tests. Budget checks passed. Two studied routes measured 6.5–6.7 ms median p95.
+- Native doorway navigation, reversible view timelines, focus feedback, Thresholds cancellation and retry. npm run check passed lint, strict types, 6 unit and 38 browser tests and production budgets. Largest estimate 887194 B including HTML accounting. Largest inline-plan page Timber Fold 817882 B.
 ## Current state / blockers
-- Awaiting owner acceptance. Touch emulated in Chrome. Physical devices, screen readers, other browsers and remote CI pending.
+- Awaiting Phase 08 owner acceptance. Median p95 10.7–14.5 ms on measured routes, slower than Phase 07. Occasional slower runs. Physical touch, assistive technology, other browsers and remote CI unverified.
 ## Next action
-- Review docs/acceptance.md. No Git publication before approval. Phase 08 blocked pending acceptance and publication.
+- Review docs/acceptance.md and local evidence. No Git publication before approval. Phase 09 blocked until acceptance and publication.
 ## Relevant files or references
-- C:/FORM/docs/phase-07.md, docs/progress.md, src/features/projects/SpatialStudy.tsx and .artifacts/
+- C:/FORM/docs/phase-08.md, docs/progress.md, src/motion/interaction.css, src/motion/thresholds.ts, tests/motion.spec.ts and .artifacts/

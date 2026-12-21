@@ -39,11 +39,9 @@ main:has(.interiors){display:block;padding:0}
 .interior-end p{max-width:52ch;margin:0}
 .interior-end .action{margin-top:0}
 @media(prefers-reduced-motion:no-preference){
-  .room-index span{transition:transform .2s}
+  .room-index span{transition:transform var(--motion-feedback) var(--motion-ease)}
   .room-index a:is(:hover,:focus-visible) span{transform:translateY(4px)}
-  @supports(animation-timeline:view()){
-    .room-frame img{animation:drift linear both;animation-timeline:view()}
-  }
+
 }
 @media(max-width:800px){
   .interior-opening,.room,.room:nth-of-type(even){grid-template-columns:minmax(0,1fr);gap:1.5rem}

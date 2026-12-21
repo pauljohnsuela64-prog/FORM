@@ -3,6 +3,7 @@ export function mountThresholds(signal:AbortSignal){
   if(!group) return
   const portal=document.querySelector<HTMLElement>('.portal')!
   const caption=document.querySelector('#caption')!
+  const error=document.querySelector('#plate-error')!
   const credit=document.querySelector('#credit')!
   const pin=document.querySelector('#pin')!
   const buttons=group.querySelectorAll('button')
@@ -11,6 +12,9 @@ export function mountThresholds(signal:AbortSignal){
   for(const button of buttons){
     button.addEventListener('click',async()=>{
       const {file,alt,caption:text,credit:author,x,y}=button.dataset
+      pending=undefined
+      error.textContent=''
+      if(button.getAttribute('aria-pressed')==='true') return
       const image=new Image()
       pending=image
       image.alt=alt!
@@ -20,7 +24,7 @@ export function mountThresholds(signal:AbortSignal){
       try {
         await image.decode()
       } catch {
-        if(!signal.aborted && image===pending) caption.textContent='Image unavailable. Select a view to retry.'
+        if(!signal.aborted && image===pending) error.textContent='Image unavailable. Select a view to retry.'
         return
       }
       if(signal.aborted || pending!==image) return

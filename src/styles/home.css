@@ -58,18 +58,12 @@ main:has(.home){display:block;padding:0}
   .crop{aspect-ratio:1.15}
 }
 @media(prefers-reduced-motion:no-preference){
-  .portal:before,.portal:after{content:'';background:var(--paper);width:43%;z-index:1;animation:door .92s cubic-bezier(.2,.65,.2,1) both;pointer-events:none}
+  .portal:before,.portal:after{content:'';background:var(--paper);width:43%;z-index:1;animation:door var(--motion-reveal) var(--motion-ease) both;pointer-events:none}
   .portal:after{left:auto;right:0;animation-name:doorRight}
   @keyframes door{from{transform:translateX(-30%)}to{transform:translateX(-101%)}}
   @keyframes doorRight{from{transform:translateX(30%)}to{transform:translateX(101%)}}
-  .portal img+img{animation:passage .6s cubic-bezier(.2,.65,.2,1)}
+  .portal img+img{animation:passage var(--motion-reveal) var(--motion-ease)}
   @keyframes passage{from{clip-path:inset(0 44% 0 52%)}to{clip-path:inset(0)}}
-  .work .crop{transition:translate .4s}
-  .work:hover .crop{translate:0 -6px}
-  @supports(animation-timeline:view()){
-    .essay h2,.essay p,.crop{animation:enter linear both;animation-timeline:view();animation-range:entry 0% entry 90%}
-    @keyframes enter{from{opacity:.4;transform:translateY(20px)}to{opacity:1;transform:none}}
-    .crop img{animation:drift linear both;animation-timeline:view()}
-    @keyframes drift{from{transform:scale(1.1) translateY(-4%)}to{transform:scale(1.1) translateY(4%)}}
-  }
+  .work .crop{transition:translate var(--motion-shift) var(--motion-ease)}
+  .work:is(:hover,:focus-visible) .crop{translate:0 -6px}
 }
