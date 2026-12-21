@@ -1,4 +1,74 @@
-/* Motion is optional. State and focus never wait for transitions. */
+/* Motion never owns navigation, visibility or focus. */
+:root {
+  --motion-feedback: 180ms;
+  --motion-shift: 320ms;
+  --motion-reveal: 560ms;
+  --motion-ease: cubic-bezier(.2,.65,.2,1);
+}
+
 @media (prefers-reduced-motion: no-preference) {
-  a, button { transition: color 180ms ease, background-color 180ms ease }
+  a, button, summary {
+    transition: color var(--motion-feedback) ease, background-color var(--motion-feedback) ease,
+      border-color var(--motion-feedback) ease;
+  }
+  .study-title span:last-child, .work .row span, .case-heading a span, .neighbors .label {
+    transition: translate var(--motion-feedback) var(--motion-ease);
+  }
+  .study:is(:hover,:focus-visible) .study-title span:last-child,
+  .work:is(:hover,:focus-visible) .row span { translate: 3px -3px }
+  .case-heading a:is(:hover,:focus-visible) span { translate: 0 3px }
+  .neighbors a[rel=next]:is(:hover,:focus-visible) .label { translate: -5px 0 }
+  .neighbors a[rel=prev]:is(:hover,:focus-visible) .label { translate: 5px 0 }
+
+  /* The browser owns history and interruption. Only the incoming snapshot opens. */
+  @view-transition { navigation: auto }
+  ::view-transition-group(root) { animation-duration: var(--motion-reveal) }
+  ::view-transition-old(root) {
+    animation: recede var(--motion-reveal) var(--motion-ease) both;
+    mix-blend-mode: normal;
+  }
+  ::view-transition-new(root) {
+    animation: doorway var(--motion-reveal) var(--motion-ease) both;
+    mix-blend-mode: normal;
+  }
+  ::view-transition { pointer-events: none }
+  :root:active-view-transition .portal::before,
+  :root:active-view-transition .portal::after { visibility: hidden }
+  @keyframes recede { to { opacity: .55 } }
+  @keyframes doorway { from { clip-path: inset(0 43%) } to { clip-path: inset(0) } }
+
+  /* Exit motion is bounded by the photographic frame, independent of plate changes. */
+  @supports (animation-timeline: view()) and (overflow: clip) {
+    /* Hidden would give the images a local, non-scrolling timeline. */
+    main :is(.hero, .vista, .interior-cover, .crop, .room-frame, .fragment) { overflow: clip }
+    .hero .portal, .vista .portal, .interior-cover .portal {
+      animation: departure linear both;
+      animation-timeline: view();
+      animation-range: exit 0% exit 100%;
+    }
+    @keyframes departure {
+      from { transform: scale(1) }
+      to { transform: translateY(3%) scale(1.065) }
+    }
+    .essay h2, .essay p, .work .crop, .room-text h2, .case-grid h2 {
+      animation: rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 95%;
+    }
+    @keyframes rise {
+      from { transform: translateY(14px) }
+      to { transform: none }
+    }
+    .crop img, .room-frame img {
+      animation: drift linear both;
+      animation-timeline: view();
+    }
+    @keyframes drift {
+      from { transform: scale(1.1) translateY(-4%) }
+      to { transform: scale(1.1) translateY(4%) }
+    }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none }
 }

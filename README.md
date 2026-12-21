@@ -1,5 +1,5 @@
-# FORM · Phase 07
-An architecture and interiors studio foundation. Studio and sample project are fictional. Phase 01 Hybrid D was selected and published at 4254e2e. Phase 06 published. Review /projects/house-of-light/#plan and [Phase 07 evidence](docs/phase-07.md) before publication.
+# FORM · Phase 08
+Fictional architecture and interiors studies in the approved Hybrid D direction. Phase 07 published at c622ca8. Review [motion evidence](docs/phase-08.md) and [owner checks](docs/acceptance.md) before publication.
 
 ## Local review
 Use Node 24, npm and Chrome. From C:/FORM run `npm ci`, then `npm run check`. The check chains Oxlint, strict TypeScript, Node unit tests, a static production build with size limits and Playwright smoke tests. Local tests use installed Chrome. CI installs Chromium. The tests use port 4317 and write ignored screenshots under .artifacts/.

@@ -29,5 +29,8 @@ Verified clean feat/form-phase-05, main and origin/main at 7efc5c0. Replaced six
 ## Phase 06 · Published via PR #6 at a51f62d
 Three room studies and six material notes integrated with existing projects. All 33 tests, lint, types, build and budgets passed. See [Phase 06](phase-06.md). Owner confirmed all 14 checks passed.
 
-## Phase 07 · 2026-12-20 · Owner review pending
-All six projects include plans and illustrative before/after views. Interiors link directly to #plan. Lint, TypeScript, 39 tests and all size budgets passed locally. See [Phase 07](phase-07.md). Wait for owner approval before publication. Phase 08 remains blocked.
+## Phase 07 · 2026-12-20 · Published at c622ca8
+All six projects include plans and illustrative before/after views. Interiors link directly to #plan. Lint, TypeScript, 39 tests and all size budgets passed locally. See [Phase 07](phase-07.md). Owner confirmed all 15 checks passed.
+
+## Phase 08 · 2026-12-21 · Owner review pending
+Native page transitions, reversible photographic motion, keyboard feedback and Thresholds retry handling. See [Phase 08](phase-08.md). Phase 09 requires owner acceptance and Phase 08 publication.

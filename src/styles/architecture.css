@@ -22,9 +22,9 @@ main:has(.collection){display:block;padding-block:clamp(3rem,6vw,7rem)}
 .study:hover{text-decoration:none}
 .study:is(:hover,:focus-visible) h2{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.12em}
 @media(prefers-reduced-motion:no-preference){
-  .plate img{transition:transform .65s cubic-bezier(.2,.6,.2,1)}
+  .plate img{transition:transform var(--motion-reveal) var(--motion-ease)}
   .study:is(:hover,:focus-visible) img{transform:scale(1.035)}
-  .study{animation:arrive .36s ease-out}
+  .study{animation:arrive var(--motion-shift) var(--motion-ease)}
   @keyframes arrive{from{transform:translateY(6px)}to{transform:none}}
 }
 @media(max-width:900px){

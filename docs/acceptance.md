@@ -73,12 +73,27 @@ Publication remains a separate action. Phase 04 stays blocked until publication 
 - [x] Check scrolling and tap targets on physical devices. Confirm fictional status and independent references.
 - [x] Review local measurements, record approval and verify separate publication before Phase 07.
 
-## Phase 07 · Owner review
-- [ ] Open Floor plan on all six projects. Confirm the drawings are conceptual, fictional and clearly labeled.
-- [ ] Follow each marker and its matching list link. Verify the highlighted heading, notes and browser history.
-- [ ] Compare the drawings by dragging left and right. Check Before, Split and After at both ends.
-- [ ] Try tap, touch drag and vertical scrolling on a physical phone. Review 320, 375, 768 and 1440px.
-- [ ] Tab through links and controls. Check focus, Home, End, arrows, spoken percentages and captions at zoom.
-- [ ] With JavaScript off verify both drawings, captions, plan links and room explanations. Repeat with reduced motion.
-- [ ] Verify the interiors return link, architecture filters, previous/next navigation and homepage Thresholds.
-- [ ] Review local performance and approve Phase 07 before publication. Verify publication before starting Phase 08.
+## Phase 07 · Owner confirmed 15/15 · published at c622ca8
+- [x] Open Floor plan on all six projects. Confirm the drawings are conceptual, fictional and clearly labeled.
+- [x] Follow each marker and its matching list link. Verify the highlighted heading, notes and browser history.
+- [x] Compare the drawings by dragging left and right. Check Before, Split and After at both ends.
+- [x] Try tap, touch drag and vertical scrolling on a physical phone. Review 320, 375, 768 and 1440px.
+- [x] Tab through links and controls. Check focus, Home, End, arrows, spoken percentages and captions at zoom.
+- [x] With JavaScript off verify both drawings, captions, plan links and room explanations. Repeat with reduced motion.
+- [x] Verify the interiors return link, architecture filters, previous/next navigation and homepage Thresholds.
+- [x] Review local performance and approve Phase 07 before publication. Verify publication before starting Phase 08.
+
+## Phase 08 · Owner review pending
+Run `npm run dev` and use the local URL printed by Vite.
+
+- [ ] At 320, 375, 768 and 1440 px inspect text, image edges and focus rings throughout the site. Repeat at 200% zoom.
+- [ ] Open the homepage directly. Rapidly switch Facade → Interior → Detail → Facade, including during the opening. Check the caption, locator, credit and photo agree.
+- [ ] Block an uncached plate request. Verify the previous view remains intact and retry succeeds once unblocked.
+- [ ] Scroll down and reverse through the hero, works, interiors and project photographs. Resize mid-scroll. Check for clipping, jumps or sticky scrolling.
+- [ ] Open a filtered architecture card, then immediately use Back and Forward. Verify the URL, selection and native navigation survive interruption.
+- [ ] Check the single doorway reveal between pages in supporting browsers. Verify direct links, hash targets and normal navigation elsewhere.
+- [ ] Tab and press Enter through cards, room links and adjacent studies. Confirm visible focus and readable labels with a screen reader.
+- [ ] On a phone, tap a plan hotspot and drag the comparison. Check vertical scrolling. On desktop use arrows, Home and End.
+- [ ] Toggle reduced motion mid-scene and reload. Verify no decorative movement, with full content and working controls.
+- [ ] Disable JavaScript. Check links, the unfiltered collection, room notes and both comparison drawings.
+- [ ] Review Phase 08 evidence and physical device smoothness before approval. Publication requires separate authorization.

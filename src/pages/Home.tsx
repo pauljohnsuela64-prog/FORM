@@ -36,6 +36,7 @@ export function Home(){
         </svg>
         <div role="status"><div id="caption">{views[0].text}</div>
           <small>Reference · <span id="credit">{cover.credit}</span> / Unsplash</small>
+          <div id="plate-error"></div>
         </div>
       </div>
     </section>
