@@ -38,5 +38,8 @@ Native page transitions, reversible photographic motion, keyboard feedback and T
 ## Phase 09 · 2026-12-21 · Published at 4459963
 Studio narrative, three service scopes linked to studies and three fictional profiles. Inquiry remains in preparation. See [Phase 09 evidence](phase-09.md). Owner confirmed 9/9 checks and 50 automated tests passed.
 
-## Phase 10 · 2026-12-21 · Owner review pending
-Local demonstration with editable review, discard confirmation, explicit clearing and a script-free worksheet. No external delivery. See [Phase 10](phase-10.md). Phase 11 requires owner acceptance and Phase 10 publication.
+## Phase 10 · 2026-12-21 · Published at 87816d2
+Local demonstration with editable review, discard confirmation, explicit clearing and a script-free worksheet. No external delivery. See [Phase 10](phase-10.md). Owner confirmed 10/10 checks, all 57 automated tests and existing USD ranges.
+
+## Phase 11 · 2026-12-22 · Owner review pending
+Reflow, mobile menu, contrast, card names, range feedback and inquiry focus. 59 automated tests, lint, strict types, production build and budgets passed. 68 axe scans, 468 layout checks, 400% zoom and 52 captures. See [technical evidence](phase-11.md) and [audit](accessibility-audit.md). Slower frame medians on five comparisons. Real devices, readers and Safari pending. No publication authorized.
