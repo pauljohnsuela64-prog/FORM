@@ -125,17 +125,32 @@ Run `npm run dev` from C:/FORM and open the printed local address. Use only inve
 - [x] Inspect Network and Storage during review, editing and completion. Confirm no answer requests, saved draft or URL values.
 - [x] Review local budgets and regression evidence before approval. USD ranges approved.
 
-## Phase 11 · Mobile and accessibility · Owner review pending
+## Phase 11 · Mobile and accessibility · Accepted 10/10 · Merged at d6fbfc3
 
 Use only fictional answers. Run `npm run dev` in C:/FORM. For a phone on the same trusted private Wi-Fi, run `npm run build` then `npm exec -- vite preview --host <PC-private-IPv4>` with the PC's LAN address. Open the printed URL and stop the server with Ctrl+C afterwards. No public tunnel. Record device, OS, browser, reader version, route, result and reproduction steps for each issue.
 
-- [ ] On Windows with NVDA and Chrome or Firefox, use H for headings, D for landmarks and Tab for controls. Check one main, one primary navigation and one page heading per route. Tab from a fresh load, activate Skip to content, then check reverse Tab, visible focus, Menu, Escape and focus return.
-- [ ] On iPhone Safari with VoiceOver use the rotor for headings and links, swipe through controls and double-tap to activate. Repeat the following interactions with NVDA. Listen for meaningful image descriptions, logical reading order and no duplicate readings from hidden content.
-- [ ] On Home choose Interior then Detail rapidly. Check the selected state, updated caption and credit. Enable Reduce Motion and repeat. Interrupt navigation with Back and Forward. Content and controls must remain usable.
-- [ ] In Architecture choose Houses, Pavilions and All studies. Hear the selected filter and result count. Visit /architecture/?category=missing, reset, open a card by name, and return with Back. Expand a material on Interiors and follow related work.
-- [ ] On a project, compare each numbered plan link with its room name and linked note. Verify focus lands on the note. Try slider arrows, Home and End or VoiceOver adjust gestures. Record exactly what is announced for 51% before and 49% after. Verify Before, Split and After work without dragging.
-- [ ] Submit a blank review. Listen for the four field names and check first invalid focus, hints and field errors. Correct errors one at a time with invented data and a sample @example.com address. Review, bypass the draft, edit and verify values persist. Check Keep editing, clear, finish, restart and Back. Expect no saved answers, request or URL data.
-- [ ] On real iOS Safari and Android Chrome test portrait and landscape, larger system text, pinch zoom, keyboard open, touch scrolling across the slider, tapping markers, selecting budget options and selecting draft text. Check for clipped labels, obstructed focus and unintended activation.
-- [ ] Inspect all templates at 320, 375, 768, 1024 and 1440 px, 200% text and 400% browser zoom. Check hero contrast during transitions, visible focus over images and wrap of long selections. Check desktop Safari where available.
-- [ ] Disable JavaScript and check menu, collection links, material disclosures, zone list, both drawings and editable worksheet. Expect no review or delivery control. Restore JavaScript and throttle images to check fallbacks.
-- [ ] Review [technical evidence](phase-11.md), [audit](accessibility-audit.md) and .artifacts/phase11 screenshots. Report failures before acceptance. Publication requires separate authorization.
+- [x] On Windows with NVDA and Chrome or Firefox, use H for headings, D for landmarks and Tab for controls. Check one main, one primary navigation and one page heading per route. Tab from a fresh load, activate Skip to content, then check reverse Tab, visible focus, Menu, Escape and focus return.
+- [x] Repeat the following interactions with NVDA. Listen for meaningful image descriptions, logical reading order and no duplicate readings from hidden content.
+  - Deferred, not tested — iPhone Safari with VoiceOver rotor, swiping and double-tap activation.
+- [x] On Home choose Interior then Detail rapidly. Check the selected state, updated caption and credit. Enable Reduce Motion and repeat. Interrupt navigation with Back and Forward. Content and controls must remain usable.
+- [x] In Architecture choose Houses, Pavilions and All studies. Hear the selected filter and result count. Visit /architecture/?category=missing, reset, open a card by name, and return with Back. Expand a material on Interiors and follow related work.
+- [x] On a project, compare each numbered plan link with its room name and linked note. Verify focus lands on the note. Try slider arrows, Home and End or VoiceOver adjust gestures. Record exactly what is announced for 51% before and 49% after. Verify Before, Split and After work without dragging.
+- [x] Submit a blank review. Listen for the four field names and check first invalid focus, hints and field errors. Correct errors one at a time with invented data and a sample @example.com address. Review, bypass the draft, edit and verify values persist. Check Keep editing, clear, finish, restart and Back. Expect no saved answers, request or URL data.
+- [x] Safari portion deferred. On Android Chrome test portrait and landscape, larger system text, pinch zoom, keyboard open, touch scrolling across the slider, tapping markers, selecting budget options and selecting draft text. Check for clipped labels, obstructed focus and unintended activation.
+- [x] Inspect all templates at 320, 375, 768, 1024 and 1440 px, 200% text and 400% browser zoom. Check hero contrast during transitions, visible focus over images and wrap of long selections. Desktop Safari remains deferred.
+- [x] Disable JavaScript and check menu, collection links, material disclosures, zone list, both drawings and editable worksheet. Expect no review or delivery control. Restore JavaScript and throttle images to check fallbacks.
+- [x] Review [technical evidence](phase-11.md), [audit](accessibility-audit.md) and .artifacts/phase11 screenshots. Report failures before acceptance. Publication requires separate authorization.
+
+## Phase 12 · Performance, SEO and testing · Awaiting owner acceptance
+
+Start in C:/FORM. Run `npm run dev` for the default local preview. Do not use real client details. Record browser, OS, viewport and any failing step. No Git publication is included.
+
+- [ ] Compare Home, Architecture, Interiors, Studio, Services, Team, Inquiry and all six studies with the Phase 11 screenshots. Check the photography, type, menu and focus at 320, 375, 768 and 1440 px.
+- [ ] Use the keyboard to change Thresholds quickly, filter Houses, open a study, reverse scroll, resize, return via Back and go Forward. Check the doorway on an eligible same-origin navigation. If a snapshot is interrupted the destination still needs to load.
+- [ ] Open room materials, follow a marker to its note, and use the slider by drag, arrows, Home, End and presets. Repeat with reduced motion and JavaScript disabled. Check native links and the paired static drawings.
+- [ ] Try blank and invalid consultation answers. Check the approved USD choices, review, edit, discard, finish, restart and Back. With invented data confirm no answer request, URL value or stored draft. Check the offline worksheet.
+- [ ] Inspect page source for distinct titles and descriptions. In the default build confirm noindex, disallow, no sitemap and no canonical. Open an unknown address and verify HTTP 404 and the home link.
+- [ ] Review the [SEO audit](seo-audit.md) and local production fixture with the reserved example host. Inspect the clean URL for a filtered category, all 13 sitemap locations, social images, descriptions and fictional language. Do not publish the fixture.
+- [ ] Review [performance evidence](performance.md), including individual Lighthouse scores and outliers. Check scrolling on a physical phone and on battery power. Note visible stutters and the device refresh rate.
+- [ ] Repeat accessibility checks with keyboard, zoom, large text and assistive technology where available. Desktop Safari and VoiceOver remain explicitly deferred. Track them separately from automated WebKit.
+- [ ] Review automated test evidence, asset licensing, outstanding limitations and the [Phase 13 readiness checklist](production-readiness.md). Record acceptance or defects. Publication and deployment need separate authorization.

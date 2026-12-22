@@ -1,12 +1,13 @@
 ## Updated
-- 2026-12-22 | FORM feat/form-phase-11 | base 87816d2 | uncommitted
+- 2026-12-22 | FORM feat/form-phase-12 | base d6fbfc3 | uncommitted
 ## Objective
-- Phase 10 merged, owner confirmed 57 tests and 10 checks, USD ranges approved. Phase 11 mobile and accessibility only.
+- Phase 11 merged with 10/10 owner checks. Phase 12 local performance, SEO and testing. Safari and VoiceOver explicitly deferred.
 ## Completed and verified
-- Responsive navigation, reflow, contrast, comparison feedback, error announcements and review focus. No new dependencies. 59 tests, strict types, lint, build and budgets passed. 68 Chrome axe scans with no reported violations, 468 three-engine layout checks, native 400% zoom and 52 screenshots. Largest estimate 888835 B. Local-only consultation privacy retained.
+- Earlier font loading, responsive practice imagery, static metadata, safe noindex defaults, generated sitemap, robots and 404, Firefox outgoing transition handling and keyboard fixes. No new dependencies. Strict types, lint, asset budgets, 6 Node tests, 57 browser tests per engine on Chrome, Firefox and WebKit passed. 68 axe scans and 468 responsive checks. Two production build hashes matched across 39 files.
+- Local Lighthouse mobile performance medians 99–100 and desktop 99–100. Other scored categories 100. One mobile Home trial scored 82. Matched p95 medians 6.2–16.6 ms. Estimated maximum route 891148 B.
 ## Current state / blockers
-- Await owner acceptance. NVDA, VoiceOver, Safari and real touch pending. Chrome range value is numeric, description includes both percentages. Five frame medians slower than baseline, all medians within target. Lighthouse CLI unavailable. No WCAG certification.
+- Owner acceptance pending. GPU scheduling varies. Doorway can be skipped under contention. Real production origin, external social rendering, field vitals, Safari and VoiceOver unverified. Use invented data only. Never publish the reserved fixture.
 ## Next action
-- Follow Phase 11 in docs/acceptance.md using invented answers only. Record issues. No commit, push, PR, merge, deployment or Phase 12 without separate authorization.
+- Review docs/acceptance.md Phase 12, docs/performance.md and docs/seo-audit.md. No commit, push, PR, merge, deployment or Phase 13 without separate authorization.
 ## Relevant files or references
-- C:/FORM/docs/phase-11.md, docs/accessibility-audit.md, scripts/accessibility.mjs, tests/accessibility.spec.ts, .artifacts/phase11/ and docs/progress.md.
+- C:/FORM/docs/phase-12.md, docs/progress.md, docs/production-readiness.md, scripts/build.tsx, scripts/metadata.tsx, tests/seo.spec.ts and .artifacts/.
