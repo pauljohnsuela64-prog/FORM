@@ -41,5 +41,8 @@ Studio narrative, three service scopes linked to studies and three fictional pro
 ## Phase 10 · 2026-12-21 · Published at 87816d2
 Local demonstration with editable review, discard confirmation, explicit clearing and a script-free worksheet. No external delivery. See [Phase 10](phase-10.md). Owner confirmed 10/10 checks, all 57 automated tests and existing USD ranges.
 
-## Phase 11 · 2026-12-22 · Owner review pending
-Reflow, mobile menu, contrast, card names, range feedback and inquiry focus. 59 automated tests, lint, strict types, production build and budgets passed. 68 axe scans, 468 layout checks, 400% zoom and 52 captures. See [technical evidence](phase-11.md) and [audit](accessibility-audit.md). Slower frame medians on five comparisons. Real devices, readers and Safari pending. No publication authorized.
+## Phase 11 · 2026-12-22 · Merged at d6fbfc3
+Reflow, mobile menu, contrast, card names, range feedback and inquiry focus. 59 automated tests, lint, strict types, production build and budgets passed. 68 axe scans, 468 layout checks, 400% zoom and 52 captures. See [technical evidence](phase-11.md) and [audit](accessibility-audit.md). Slower frame medians on five comparisons. Owner confirmed 10/10 checks. Safari and VoiceOver remain deferred.
+
+## Phase 12 · 2026-12-22 · Owner review pending
+Earlier font discovery, right-sized practice imagery, production metadata and crawl controls, custom 404 and expanded engine verification. Strict types, lint, build, 6 Node and 57 browser tests per engine passed. Mobile Lighthouse performance medians 99–100, one trial 82. Maximum median scroll interval 16.6 ms. GPU outliers and skipped browser snapshots under load remain risks. See [implementation](phase-12.md), [measurements](performance.md), [SEO](seo-audit.md) and [acceptance](acceptance.md). Safari and VoiceOver deferred. No publication or Phase 13 authorization.

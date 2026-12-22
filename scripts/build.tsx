@@ -1,3 +1,4 @@
+import { Metadata, productionOrigin } from './metadata'
 import { practice } from '../src/content/practice'
 import { build } from 'vite'
 import { renderToStaticMarkup } from 'react-dom/server'
@@ -12,6 +13,10 @@ import { stories } from '../src/content/stories'
 
 import { interiors, validateRooms } from '../src/content/rooms'
 
+const origin=productionOrigin(process.env.FORM_BUILD,process.env.FORM_SITE_URL)
+const routes:string[]=[]
+// Avoid a late browser icon request during local consultation.
+const icon='data:image/svg+xml;base64,'+readFileSync('assets/favicon.svg').toString('base64')
 validate(projects)
 validateRooms()
 for(const project of projects){
@@ -63,10 +68,13 @@ const sittingWide=copy('sitting-1600.webp','assets/interiors/')
 budget('Interior mobile',sittingSmall,350000)
 budget('Interior desktop',sittingWide,600000)
 function page(path:string,title:string,project?:Project){
+  routes.push(path)
   const html = '<!doctype html>'+renderToStaticMarkup(
     <html lang="en"><head>
       <meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
-      <title>{title+' — FORM'}</title>
+      <Metadata path={path} title={title} project={project} origin={origin}/>
+      <link rel="icon" href={icon}/>
+      {['dm-sans','instrument-serif'].map(font=><link key={font} rel="preload" as="font" type="font/woff2" crossOrigin="anonymous" href={'/assets/'+font+'.woff2'}/>)}
       <link rel="stylesheet" href="/style.css"/>
       <script type="module" src="/client.js"/>
     </head><body><Shell path={path} title={title} project={project}/></body></html>)
@@ -82,3 +90,12 @@ function page(path:string,title:string,project?:Project){
 page('/','Architecture & Interiors',projects[0])
 for(const name of sections) page(sectionPath(name),name)
 for(const project of projects) page(projectPath(project.slug),project.title,project)
+
+writeFileSync('dist/404.html','<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Page not found — FORM</title><link rel="stylesheet" href="/style.css"></head><body><main class="container"><h1>Page not found</h1><a class="action" tabindex="0" href="/">Return to FORM</a></main></body></html>')
+writeFileSync('dist/robots.txt',origin
+  ? 'User-agent: *\nAllow: /\nSitemap: '+origin+'/sitemap.xml\n'
+  : 'User-agent: *\nDisallow: /\n')
+if(origin){
+  const entries=routes.map(path=>'<url><loc>'+origin+path+'</loc></url>')
+  writeFileSync('dist/sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+entries.join('\n')+'\n</urlset>\n')
+}

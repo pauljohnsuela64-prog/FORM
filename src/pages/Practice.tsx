@@ -17,7 +17,7 @@ export function Practice({page,title}:{page:PracticePage,title:string}){
         </nav>
       </div>
       <figure>
-        <div className="vista"><div className="portal"><ArchitecturalImage plate={plate}/></div></div>
+        <div className="vista"><div className="portal"><ArchitecturalImage plate={plate} sizes="(max-width: 42rem) 92vw, (max-width: 56rem) 46vw, 54vw"/></div></div>
         <figcaption>Visual reference · {plate.credit} / Unsplash</figcaption>
       </figure>
     </div>

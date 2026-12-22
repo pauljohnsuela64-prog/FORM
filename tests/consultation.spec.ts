@@ -54,7 +54,7 @@ test('local consultation validates, recovers and finishes without transfer',asyn
 })
 
 test('touch cancellation, navigation and project entry',async({browser,baseURL})=>{
-  const page=await browser.newPage({baseURL,hasTouch:true,isMobile:true,viewport:{width:375,height:812}})
+  const page=await browser.newPage({baseURL,hasTouch:true,isMobile:browser.browserType().name()!=='firefox',viewport:{width:375,height:812}})
   await page.goto('/projects/house-of-light/')
   await page.locator('.case-end a[href="/inquiry/"]').tap()
   await brief(page)

@@ -31,3 +31,11 @@ function mount() {
 }
 mount()
 window.addEventListener('pageshow', event => { if (event.persisted) mount() })
+
+// Firefox can reject the outgoing snapshot when the old document becomes hidden.
+// The incoming page owns the animation and native navigation continues.
+window.addEventListener('pageswap',event=>{
+  event.viewTransition?.ready.catch((error:DOMException)=>{
+    if(error.name!=='InvalidStateError')throw error
+  })
+})

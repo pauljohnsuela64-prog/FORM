@@ -55,12 +55,33 @@ test('keyboard route changes and history retain filtered work',async({page})=>{
   await page.addInitScript(()=>{
     window.addEventListener('pagereveal',event=>{
       const transition=Reflect.get(event,'viewTransition')
-      if(transition) transition.ready.then(()=>{
+      document.documentElement.dataset.revealed='true'
+      if(!transition){
+        document.documentElement.dataset.scene='no incoming transition'
+        return
+      }
+      transition.ready.then(()=>{
         document.documentElement.dataset.scene=document.getAnimations().filter(a=>a instanceof CSSAnimation).map(a=>(a as CSSAnimation).animationName).join(',')
-      })
+      },(error:Error)=>{document.documentElement.dataset.scene=error.message})
+    })
+    document.addEventListener('animationstart',event=>{
+      if(event.animationName==='doorway' && event.pseudoElement.startsWith('::view-transition-new')){
+        document.documentElement.dataset.scene=event.animationName
+      }
     })
   })
+  await page.bringToFront()
   await page.goto('/architecture/')
+  if(await page.evaluate(()=>'onpagereveal' in window)){
+    await expect(page.locator('html')).toHaveAttribute('data-revealed','true')
+  }
+  await page.evaluate(async()=>{
+    // Wait for the incoming collection's finite entrance before requesting another snapshot.
+    await document.fonts.ready
+    const cards=Array.from(document.querySelectorAll('.study'))
+    await Promise.all(cards.flatMap(card=>card.getAnimations()).map(animation=>animation.finished))
+    await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))
+  })
   await page.locator('.study').first().click()
   await expect(page.locator('h1')).toHaveText('House of Light')
   if(await page.evaluate(()=>'onpagereveal' in window && 'CSSViewTransitionRule' in window)){
@@ -79,7 +100,7 @@ test('keyboard route changes and history retain filtered work',async({page})=>{
 })
 
 test('touch and reduced motion keep native navigation and comparison controls',async({browser,baseURL})=>{
-  const page=await browser.newPage({baseURL,hasTouch:true,isMobile:true,viewport:{width:375,height:812},reducedMotion:'reduce'})
+  const page=await browser.newPage({baseURL,hasTouch:true,isMobile:browser.browserType().name()!=='firefox',viewport:{width:375,height:812},reducedMotion:'reduce'})
   await page.goto('/')
   await page.locator('[data-view="2"]').tap()
   await expect(page.locator('#caption')).toContainText('timber')

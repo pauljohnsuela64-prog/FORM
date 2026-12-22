@@ -37,7 +37,7 @@ try {
                 img.loading='eager'
                 return img.decode()
               })))
-              await page.screenshot({fullPage:true,path:'.artifacts/phase11/'+(route.split('/').at(-2)||'home')+'-'+width+'.png'})
+              await page.screenshot({fullPage:true,path:'.artifacts/phase12/'+(route.split('/').at(-2)||'home')+'-'+width+'.png'})
             }
           }
         }

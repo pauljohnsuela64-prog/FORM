@@ -63,7 +63,7 @@ for(const width of [320,375,768,1440]){
 }
 
 test('touch drag, shortcuts and interior return path',async({browser,baseURL})=>{
-  const page=await browser.newPage({baseURL,hasTouch:true,isMobile:true,viewport:{width:375,height:812}})
+  const page=await browser.newPage({baseURL,hasTouch:true,isMobile:browser.browserType().name()!=='firefox',viewport:{width:375,height:812}})
   await page.goto('/interiors/')
   await page.locator('#morning-room .plan-link').tap()
   await expect(page).toHaveURL(/morning-room\/#plan$/)
@@ -72,12 +72,17 @@ test('touch drag, shortcuts and interior return path',async({browser,baseURL})=>
   const slider=page.getByRole('slider')
   await slider.scrollIntoViewIfNeeded()
   const box=(await slider.boundingBox())!
-  const session=await page.context().newCDPSession(page)
-  for(const fraction of [.5,.6,.7,.8]){
-    await session.send('Input.dispatchTouchEvent',{type:fraction===.5?'touchStart':'touchMove',
-      touchPoints:[{x:box.x+box.width*fraction,y:box.y+box.height/2}]})
+  if(browser.browserType().name()==='chromium'){
+    const session=await page.context().newCDPSession(page)
+    for(const fraction of [.5,.6,.7,.8]){
+      await session.send('Input.dispatchTouchEvent',{type:fraction===.5?'touchStart':'touchMove',
+        touchPoints:[{x:box.x+box.width*fraction,y:box.y+box.height/2}]})
+    }
+    await session.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]})
+  }else{
+    // CDP touch sequences are Chromium-only. Exercise the same endpoint with a tap.
+    await slider.tap({position:{x:box.width*.8,y:box.height/2}})
   }
-  await session.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]})
   expect(Number(await slider.inputValue())).toBeGreaterThan(70)
   await page.getByRole('button',{name:'After',exact:true}).tap()
   await expect(slider).toHaveValue('0')
