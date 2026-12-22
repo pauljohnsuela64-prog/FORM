@@ -29,7 +29,7 @@ export function Architecture(){
           ? base+'-480.webp 480w, '+base+'-720.webp 720w'
           : base+'-720.webp 720w, '+base+'-1600.webp 1600w'
         return <a key={p.slug} className="study" data-category={p.category.toLowerCase()}
-          href={projectPath(p.slug)} aria-labelledby={'study-'+p.number}>
+          href={projectPath(p.slug)}>
           <div className="plate">
             <img src={base+'-720.webp'} srcSet={sources}
               sizes={i===0?'(max-width: 680px) 95vw, 56vw':'(max-width: 680px) 94vw, 44vw'}
@@ -37,7 +37,7 @@ export function Architecture(){
           </div>
           <div className="study-title">
             <span className="label">{p.number}</span>
-            <h2 id={'study-'+p.number}>{p.title}</h2><span aria-hidden="true">↗</span>
+            <h2>{p.title}</h2><span aria-hidden="true">↗</span>
           </div>
           <p>{p.summary}</p>
           <small>{p.category} &nbsp; / &nbsp; {p.materials.join(' · ')}</small>

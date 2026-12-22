@@ -46,7 +46,7 @@ export function SpatialStudy({slug}:{slug:string}){
           </div>
         </div>
         <div className="compare-actions" hidden>
-          <span id="compare-help">Drag the divider or use the arrow keys.</span>
+          <span id="compare-help"><strong id="split-value"/> · Use Before, Split or After, drag the divider or use the arrow keys.</span>
           <div role="group" aria-label="Comparison views">
             <button data-value="100">Before</button><button data-value="50">Split</button><button data-value="0">After</button>
           </div>

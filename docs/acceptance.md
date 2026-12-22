@@ -111,16 +111,31 @@ From C:/FORM run `npm run dev`. Open the printed URL and select Studio.
 - [x] Disable JavaScript and repeat navigation. Enable reduced motion and check that photographs remain visible without movement.
 - [x] Revisit Thresholds, filtered work, a project plan and its comparison controls. Review performance evidence before authorizing publication.
 
-## Phase 10 · Owner review pending
+## Phase 10 · Accepted 10/10 · Published at 87816d2
 Run `npm run dev` from C:/FORM and open the printed local address. Use only invented examples such as River and river@example.com.
 
-- [ ] Open Inquiry from the homepage, all three services and a project. Verify the fictional demo notice and absence of delivery promises.
-- [ ] Review layout at 320, 375, 768 and 1440 px and 200% zoom. Check keyboard order and visible focus.
-- [ ] Review blank answers. Confirm the error count, first invalid focus and associated text. Check spaces, malformed addresses and non-example.com domains.
-- [ ] Complete the seven controls. Review the selectable draft, edit scope and confirm the remaining choices persist. Try leaving preferences empty and parameters undecided.
-- [ ] On a phone, test touch selection, editing and scrolling with the keyboard open. Repeat with reduced motion and screen reader feedback.
-- [ ] Choose Discard draft, then Keep editing. Confirm the answers survive. Discard again and clear them.
-- [ ] Finish the demo. Verify no booking or delivery claim, cleared answers and a blank restart. Leave and return with browser Back.
-- [ ] Disable JavaScript. Verify worksheet instructions, editable controls and native navigation without a submit action.
-- [ ] Inspect Network and Storage during review, editing and completion. Confirm no answer requests, saved draft or URL values.
-- [ ] Review local budgets and regression evidence before approval. Phase 11 requires separate publication.
+- [x] Open Inquiry from the homepage, all three services and a project. Verify the fictional demo notice and absence of delivery promises.
+- [x] Review layout at 320, 375, 768 and 1440 px and 200% zoom. Check keyboard order and visible focus.
+- [x] Review blank answers. Confirm the error count, first invalid focus and associated text. Check spaces, malformed addresses and non-example.com domains.
+- [x] Complete the seven controls. Review the selectable draft, edit scope and confirm the remaining choices persist. Try leaving preferences empty and parameters undecided.
+- [x] On a phone, test touch selection, editing and scrolling with the keyboard open. Repeat with reduced motion and screen reader feedback.
+- [x] Choose Discard draft, then Keep editing. Confirm the answers survive. Discard again and clear them.
+- [x] Finish the demo. Verify no booking or delivery claim, cleared answers and a blank restart. Leave and return with browser Back.
+- [x] Disable JavaScript. Verify worksheet instructions, editable controls and native navigation without a submit action.
+- [x] Inspect Network and Storage during review, editing and completion. Confirm no answer requests, saved draft or URL values.
+- [x] Review local budgets and regression evidence before approval. USD ranges approved.
+
+## Phase 11 · Mobile and accessibility · Owner review pending
+
+Use only fictional answers. Run `npm run dev` in C:/FORM. For a phone on the same trusted private Wi-Fi, run `npm run build` then `npm exec -- vite preview --host <PC-private-IPv4>` with the PC's LAN address. Open the printed URL and stop the server with Ctrl+C afterwards. No public tunnel. Record device, OS, browser, reader version, route, result and reproduction steps for each issue.
+
+- [ ] On Windows with NVDA and Chrome or Firefox, use H for headings, D for landmarks and Tab for controls. Check one main, one primary navigation and one page heading per route. Tab from a fresh load, activate Skip to content, then check reverse Tab, visible focus, Menu, Escape and focus return.
+- [ ] On iPhone Safari with VoiceOver use the rotor for headings and links, swipe through controls and double-tap to activate. Repeat the following interactions with NVDA. Listen for meaningful image descriptions, logical reading order and no duplicate readings from hidden content.
+- [ ] On Home choose Interior then Detail rapidly. Check the selected state, updated caption and credit. Enable Reduce Motion and repeat. Interrupt navigation with Back and Forward. Content and controls must remain usable.
+- [ ] In Architecture choose Houses, Pavilions and All studies. Hear the selected filter and result count. Visit /architecture/?category=missing, reset, open a card by name, and return with Back. Expand a material on Interiors and follow related work.
+- [ ] On a project, compare each numbered plan link with its room name and linked note. Verify focus lands on the note. Try slider arrows, Home and End or VoiceOver adjust gestures. Record exactly what is announced for 51% before and 49% after. Verify Before, Split and After work without dragging.
+- [ ] Submit a blank review. Listen for the four field names and check first invalid focus, hints and field errors. Correct errors one at a time with invented data and a sample @example.com address. Review, bypass the draft, edit and verify values persist. Check Keep editing, clear, finish, restart and Back. Expect no saved answers, request or URL data.
+- [ ] On real iOS Safari and Android Chrome test portrait and landscape, larger system text, pinch zoom, keyboard open, touch scrolling across the slider, tapping markers, selecting budget options and selecting draft text. Check for clipped labels, obstructed focus and unintended activation.
+- [ ] Inspect all templates at 320, 375, 768, 1024 and 1440 px, 200% text and 400% browser zoom. Check hero contrast during transitions, visible focus over images and wrap of long selections. Check desktop Safari where available.
+- [ ] Disable JavaScript and check menu, collection links, material disclosures, zone list, both drawings and editable worksheet. Expect no review or delivery control. Restore JavaScript and throttle images to check fallbacks.
+- [ ] Review [technical evidence](phase-11.md), [audit](accessibility-audit.md) and .artifacts/phase11 screenshots. Report failures before acceptance. Publication requires separate authorization.

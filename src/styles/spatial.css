@@ -43,4 +43,4 @@
   .spatial h2{font-size:2.3rem}
 }
 .case-links{display:flex;flex-wrap:wrap;gap:.25rem 1.4rem}
-.case-links a{white-space:nowrap}
+.compare-actions button{min-width:44px;justify-content:center}

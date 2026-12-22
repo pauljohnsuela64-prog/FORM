@@ -38,6 +38,8 @@ for(const width of [320,375,768,1440]){
     await slider.focus()
     await page.keyboard.press('ArrowRight')
     await expect(slider).toHaveValue('51')
+    await expect(slider).toHaveAccessibleDescription(/51% before, 49% after/)
+    await expect(slider).toHaveAttribute('aria-valuetext','51% before, 49% after')
     await page.keyboard.press('Home')
     await expect(slider).toHaveValue('0')
     await page.keyboard.press('End')

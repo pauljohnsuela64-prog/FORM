@@ -27,7 +27,7 @@ export function Consultation(){
         <h2 tabIndex={-1} id="answers-title">Project brief</h2>
         <p>All fields are required except preferences. You can leave budget and timeline undecided.</p>
         <noscript><p>Use this as a worksheet. Copy your notes manually. Review and clearing tools need JavaScript.</p></noscript>
-        <div role="alert" id="issues"/>
+        <div aria-atomic="true" role="alert" id="issues"/>
         <fieldset>
           <legend>01 &nbsp; / &nbsp; The space</legend>
           <Choice id="service" label="Service" options={services} required/>
@@ -63,6 +63,7 @@ export function Consultation(){
       <section id="review" hidden>
         <h2 tabIndex={-1} id="review-title">Review your brief</h2>
         <p>Check your sample answers. Finishing clears the draft without sending it.</p>
+        <button type="button" id="skip-draft">Skip draft to edit</button>
         <label htmlFor="draft">Local draft · select to copy manually</label>
         <textarea readOnly id="draft" rows={16} autoComplete="off"/>
         <div className="brief-actions"><button type="button" id="edit">Edit brief</button>

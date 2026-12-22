@@ -58,7 +58,7 @@ export function mountConsultation(signal:AbortSignal){
   on('preview',()=>{
     const invalid=fields.filter(field=>field.required && !validate(field))
     if(invalid.length){
-      issues.textContent='Please correct the highlighted fields ('+invalid.length+').'
+      issues.textContent='Please correct the highlighted fields ('+invalid.length+'). '+invalid.map(field=>field.labels![0].textContent).join(', ') + '.'
       invalid[0].focus()
       return
     }
@@ -67,6 +67,7 @@ export function mountConsultation(signal:AbortSignal){
     )].join('\n\n')
     show('review')
   })
+  on('skip-draft',()=>get('edit').focus())
   on('edit',()=>show('answers'))
   on('discard',()=>show('confirm-clear'))
   on('keep',()=>show('answers'))
