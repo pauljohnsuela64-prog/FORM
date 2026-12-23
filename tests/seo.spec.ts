@@ -1,6 +1,6 @@
 import {test,expect} from '@playwright/test'
 import {globSync} from 'node:fs'
-import {productionOrigin} from '../scripts/metadata'
+import {productionOrigin,buildOrigin} from '../scripts/metadata'
 
 test('production metadata requires an explicit secure origin',()=>{
   expect(productionOrigin('preview','https://form.example.org')).toBeUndefined()
@@ -15,7 +15,7 @@ test('production metadata requires an explicit secure origin',()=>{
 test('static routes, links, metadata, assets and console',async({page,request})=>{
   test.setTimeout(180000)
   const routes=globSync('dist/**/index.html').map(f=>f.slice(4,-10).replaceAll('\\','/'))
-  const origin=productionOrigin(process.env.FORM_BUILD,process.env.FORM_SITE_URL)
+  const origin=buildOrigin(process.env)
   const titles=new Set<string>()
   const descriptions=new Set<string>()
   const errors:string[]=[]
@@ -101,4 +101,23 @@ test('approved USD ranges remain available',async({page})=>{
   await expect(page.getByLabel('Budget (USD)').locator('option')).toHaveText([
     'Undecided','Under $25,000','$25,000 – $99,999','$100,000 – $499,999','$500,000 or more'
   ])
+})
+
+test('previews cannot inherit production metadata and production requires domain verification',()=>{
+  const settings={FORM_BUILD:'production',FORM_SITE_URL:'https://studio.example.org',FORM_ORIGIN_VERIFIED:'true'}
+  expect(buildOrigin(settings)).toBeUndefined()
+  for(const env of [{VERCEL_ENV:'preview'},{VERCEL:'1'},{CF_PAGES:'1'},{NETLIFY:'true'}]){
+    expect(buildOrigin({...settings,...env})).toBeUndefined()
+    expect(buildOrigin({...env,FORM_BUILD:'fixture'})).toBeUndefined()
+  }
+  const prod={...settings,VERCEL_ENV:'production',VERCEL_PROJECT_PRODUCTION_URL:'studio.example.org'}
+  expect(()=>buildOrigin(prod)).toThrow()
+  expect(()=>buildOrigin({VERCEL_ENV:'production'})).toThrow()
+  // Use the provider's documentation hostname only as a string in the validator test.
+  const host='vercel.com'
+  const valid={...prod,FORM_SITE_URL:'https://'+host,VERCEL_PROJECT_PRODUCTION_URL:host}
+  expect(buildOrigin(valid)).toBe(valid.FORM_SITE_URL)
+  expect(()=>buildOrigin({...valid,FORM_ORIGIN_VERIFIED:'false'})).toThrow()
+  expect(()=>buildOrigin({...valid,VERCEL_PROJECT_PRODUCTION_URL:'different.example.org'})).toThrow()
+  expect(buildOrigin({FORM_BUILD:'fixture'})).toBe('https://form.example.org')
 })

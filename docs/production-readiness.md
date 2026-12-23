@@ -10,3 +10,7 @@ No hosting target, live origin or release is approved by Phase 12.
 - [ ] Test HTTPS, cache behavior, deep links, native navigation, disabled JavaScript, privacy, reduced motion and mobile layouts on the approved host. Complete deferred Safari and VoiceOver checks or obtain explicit continued deferral.
 - [ ] Verify real canonical URLs, social image rendering with approved crawlers, sitemap, robots and structured data. Recheck Lighthouse on hosted output. Lab measurements cannot establish field p75 or INP.
 - [ ] Rehearse rollback and obtain explicit deployment and release approval. Only then record the release, verification and recovery instructions.
+
+## Phase 13 status
+
+The preceding Phase 12 planning list is historical. The active [owner checklist](acceptance.md), [deployment runbook](hosting.md), [hosted checks](production-validation.md) and [closure gates](closure.md) supersede it. Live hosting, rollback rehearsal and publication are unverified.

@@ -52,3 +52,19 @@ export function Metadata({path,title,project,origin}:{path:string,title:string,p
     </> : <meta name="robots" content="noindex, nofollow"/>}
   </>
 }
+
+// The reserved fixture is local only. A preview must ignore production settings.
+export function buildOrigin(env:NodeJS.ProcessEnv){
+  if(env.VERCEL_ENV==='production'){
+    const origin=productionOrigin(env.FORM_BUILD,env.FORM_SITE_URL)
+    if(!origin || env.FORM_ORIGIN_VERIFIED!=='true' ||
+       origin!=='https://'+env.VERCEL_PROJECT_PRODUCTION_URL ||
+       /\.(example|example\.(org|net|com))$/.test(new URL(origin).hostname) ||
+       /^https:\/\/example\.(org|net|com)$/.test(origin)){
+      throw new Error('Verify the production HTTPS domain and production-only settings before release')
+    }
+    return origin
+  }
+  if(env.VERCEL || env.VERCEL_ENV || env.CF_PAGES || env.NETLIFY)return
+  if(env.FORM_BUILD==='fixture')return 'https://form.example.org'
+}

@@ -45,3 +45,7 @@ Each caption names the photographer or publishing account and Unsplash. The imag
 
 ## Phase 10 · 2026-12-21
 The nested doorway illustration is original CSS geometry in src/styles/consultation.css. No new image, font, external resource or license. Screenshots contain synthetic test fixtures only.
+
+## Release candidate attribution · 23 December 2026
+
+No new photography. Seven Unsplash accounts are credited above and in the rendered pages. The FORM monogram in assets/favicon.svg is original geometry embedded at build time. DM Sans and Instrument Serif are unchanged and their OFL texts ship in dist/assets. Schematic plans, comparison drawings and CSS illustrations belong to the fictional concept. The screenshot archive is for owner review only. Confirm photo licensing, recognizable locations, property details and any artwork or people before public distribution. Prior review of an image listing does not establish all permissions.
