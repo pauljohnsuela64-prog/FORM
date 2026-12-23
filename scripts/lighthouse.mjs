@@ -8,7 +8,7 @@ const modules=pathToFileURL(process.env.LH_MODULES+'/').href
 const {default:lighthouse}=await import(modules+'lighthouse/core/index.js')
 const {default:desktop}=await import(modules+'lighthouse/core/config/desktop-config.js')
 const {launch}=await import(modules+'chrome-launcher/dist/index.js')
-const dir='.artifacts/lh12'
+const dir='.artifacts/rc13/lighthouse'
 mkdirSync(dir,{recursive:true})
 const server=await preview({preview:{host:'127.0.0.1',port:4390,strictPort:true},build:{outDir:process.argv[2]||'dist'}})
 try{

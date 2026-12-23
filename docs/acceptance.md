@@ -141,7 +141,7 @@ Use only fictional answers. Run `npm run dev` in C:/FORM. For a phone on the sam
 - [x] Disable JavaScript and check menu, collection links, material disclosures, zone list, both drawings and editable worksheet. Expect no review or delivery control. Restore JavaScript and throttle images to check fallbacks.
 - [x] Review [technical evidence](phase-11.md), [audit](accessibility-audit.md) and .artifacts/phase11 screenshots. Report failures before acceptance. Publication requires separate authorization.
 
-## Phase 12 · Performance, SEO and testing · Awaiting owner acceptance
+## Phase 12 · Merged in PR #12 at ff94f13 · historical checklist
 
 Start in C:/FORM. Run `npm run dev` for the default local preview. Do not use real client details. Record browser, OS, viewport and any failing step. No Git publication is included.
 
@@ -154,3 +154,17 @@ Start in C:/FORM. Run `npm run dev` for the default local preview. Do not use re
 - [ ] Review [performance evidence](performance.md), including individual Lighthouse scores and outliers. Check scrolling on a physical phone and on battery power. Note visible stutters and the device refresh rate.
 - [ ] Repeat accessibility checks with keyboard, zoom, large text and assistive technology where available. Desktop Safari and VoiceOver remain explicitly deferred. Track them separately from automated WebKit.
 - [ ] Review automated test evidence, asset licensing, outstanding limitations and the [Phase 13 readiness checklist](production-readiness.md). Record acceptance or defects. Publication and deployment need separate authorization.
+
+## Phase 13 · v1.0.0 release candidate · Gate 1 approved by owner
+
+See the [subsequent doorway verification](phase-13.md#gate-1-follow-up--doorway-verification). Approval is recorded at gate level only. These local checks do not authorize publication. Record device, browser, outcome and defects. Use invented details only.
+
+- [ ] Review the [technical report](phase-13.md), local evidence and [deployment plan](hosting.md). Confirm zero-cost eligibility and the intended personal demonstration use.
+- [ ] Run npm run dev in C:/FORM. Check the Hybrid D typography, crops, controls and footer at 320, 375, 768 and 1440 px. Inspect the screenshot archive and compare a real phone in portrait and landscape.
+- [ ] Use keyboard, touch, Back and Forward through Thresholds, Architecture filters, all studies, room materials, plan markers and comparisons. Check interrupted transitions and reduced motion.
+- [ ] Try skip navigation, visible focus, menu Escape, text enlargement and zoom. Check JS-disabled links, paired drawings and worksheet. Safari and VoiceOver remain deferred, never counted as passes.
+- [ ] Follow every service to the local consultation. Check invalid focus and feedback, approved USD options, review, edit, discard, completion and clearing. Confirm no answer requests or stored answers.
+- [ ] Inspect local noindex and missing routes. Review fixture metadata and the actual production URL verification process. Do not publish the fixture.
+- [ ] Review the mobile Inquiry measurements, Lighthouse variability and remaining evidence gaps. Check scrolling on a phone, including with the software keyboard open.
+- [ ] Check seven photo sources, third-party permissions, visible property details, retained font licenses and all fictional disclosures before authorizing public screenshots.
+- [ ] Review the [release draft](../RELEASE_NOTES.md), [closure record](closure.md) and [hosted checklist](production-validation.md). Record RC acceptance or required changes. Future Git, hosting, tag and release actions require separate explicit approvals.

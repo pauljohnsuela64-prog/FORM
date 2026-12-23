@@ -1,18 +1,16 @@
-# Phase 12 SEO and crawl audit
+# SEO and crawl audit · release candidate
 
-## Build contract
+## Current build contract
 
-Only the combination of `FORM_BUILD=production` and `FORM_SITE_URL` enables indexable output. The URL must be a bare HTTPS domain with optional trailing slash. The validator rejects credentials, paths, ports, query strings, fragments, IP literals, single-label hosts and common local suffixes. It checks syntax and does not verify DNS or domain ownership. Set neither value on preview deployments. A missing URL yields the protected preview even when production mode is requested. A malformed supplied production URL fails the build. Clear stale deployment artifacts before serving a different environment.
+Use the [Phase 13 runbook](hosting.md) for live settings. A local production flag alone cannot enable real canonicals. Only verified Vercel production builds use the approved domain. The reserved local fixture is for generated markup tests only. Provider previews ignore the fixture flag. No real origin is recorded.
 
-No live URL was supplied. Local verification used the reserved origin https://form.example.org, with requests served only by loopback. Never deploy or submit that fixture. Reproduce locally in a separate PowerShell session from C:/FORM with the following commands.
+From C:/FORM in PowerShell run the following for local verification.
 
 ```powershell
-$env:FORM_BUILD='production'
-$env:FORM_SITE_URL='https://form.example.org'
+$env:FORM_BUILD='fixture'
 npm run build
 npm run smoke -- tests/seo.spec.ts
 $env:FORM_BUILD=$null
-$env:FORM_SITE_URL=$null
 npm run build
 ```
 

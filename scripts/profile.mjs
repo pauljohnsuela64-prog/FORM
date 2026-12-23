@@ -1,6 +1,8 @@
 import {preview} from 'vite'
 import {chromium} from '@playwright/test'
 
+const inquiry=process.argv.includes('--inquiry')
+const viewport=inquiry?{width:375,height:812}:{width:1440,height:900}
 const headed=process.argv.includes('--headed')
 const trace=process.argv.includes('--trace')
 const server=await preview({preview:{host:'127.0.0.1',port:4368,strictPort:true}})
@@ -12,8 +14,8 @@ try {
     console.log(browser.version(),{headed,trace},gpu.auxAttributes.glRenderer,gpu.featureStatus.gpu_compositing)
     for(let trial=0;trial<(trace?1:4);trial++){
       for(const reduced of trial%2?[true,false]:[false,true]){
-        const page=await browser.newPage({viewport:{width:1440,height:900},reducedMotion:reduced?'reduce':'no-preference'})
-        await page.goto('http://127.0.0.1:4368/')
+        const page=await browser.newPage({viewport,reducedMotion:reduced?'reduce':'no-preference'})
+        await page.goto('http://127.0.0.1:4368/'+(inquiry?'inquiry/':''))
         await page.waitForTimeout(1800)
         const events=[]
         if(trace){

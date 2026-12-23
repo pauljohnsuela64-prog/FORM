@@ -1,13 +1,14 @@
 ## Updated
-- 2026-12-22 | FORM feat/form-phase-12 | base d6fbfc3 | uncommitted
+- 2026-12-23 | FORM feat/form-phase-13 | base ff94f131ed228ad944e5537ac83f43b6bb101ceb | uncommitted
 ## Objective
-- Phase 11 merged with 10/10 owner checks. Phase 12 local performance, SEO and testing. Safari and VoiceOver explicitly deferred.
+- v1.0.0 release candidate only. PR #12 merge confirmed. No live URL, deployment, tag or release publication.
 ## Completed and verified
-- Earlier font loading, responsive practice imagery, static metadata, safe noindex defaults, generated sitemap, robots and 404, Firefox outgoing transition handling and keyboard fixes. No new dependencies. Strict types, lint, asset budgets, 6 Node tests, 57 browser tests per engine on Chrome, Firefox and WebKit passed. 68 axe scans and 468 responsive checks. Two production build hashes matched across 39 files.
-- Local Lighthouse mobile performance medians 99–100 and desktop 99–100. Other scored categories 100. One mobile Home trial scored 82. Matched p95 medians 6.2–16.6 ms. Estimated maximum route 891148 B.
+- Static Vercel candidate with automatic Git deployments disabled, protected previews, provider-matched production origin and owner confirmation. No account changes. Version and lock 1.0.0. CLI and release procedures documented.
+- 8 Node, 58 browser tests per engine, 22 additional doorway runs, 68 axe scans and 468 geometry checks. 39 files reproduced exactly. Both npm audits zero known vulnerabilities. Lighthouse 24 runs, performance 99–100, other scored categories 100. Mobile Inquiry p95 median 6.3 ms on this run. GPU selection differs from prior profiling.
 ## Current state / blockers
-- Owner acceptance pending. GPU scheduling varies. Doorway can be skipped under contention. Real production origin, external social rendering, field vitals, Safari and VoiceOver unverified. Use invented data only. Never publish the reserved fixture.
+- Owner approved Gate 1. Publication check failed 57/58. Native outgoing transition present but incoming absent. Moved motion-gated opt-in into the head. Unchanged doorway test passed 30/30, full check passed, Firefox and WebKit 58/58 each, 68 scans and 468 layout checks clean. Medians met budgets with two mobile outliers. Browser cancellation cause unproven. See docs/phase-13.md and .artifacts/door-investigation/.
+- Awaiting personal/noncommercial eligibility, rights, verified production origin, rollback rehearsal and separate Git and hosting approvals. Safari and VoiceOver deferred. No WCAG or hosted performance claim.
 ## Next action
-- Review docs/acceptance.md Phase 12, docs/performance.md and docs/seo-audit.md. No commit, push, PR, merge, deployment or Phase 13 without separate authorization.
+- Read docs/phase-13.md and docs/acceptance.md. No Git changes, public deployment, tag or publication without explicit authorization. Keep RC status until hosted validation and official GitHub release are verified.
 ## Relevant files or references
-- C:/FORM/docs/phase-12.md, docs/progress.md, docs/production-readiness.md, scripts/build.tsx, scripts/metadata.tsx, tests/seo.spec.ts and .artifacts/.
+- C:/FORM/docs/hosting.md, production-validation.md, closure.md, RELEASE_NOTES.md, vercel.json and .artifacts/rc13/.

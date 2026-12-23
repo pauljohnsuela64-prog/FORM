@@ -1,0 +1,11 @@
+.artifacts/
+.git/
+.github/
+.vercel/
+.env*
+dist/
+node_modules/
+test-results/
+playwright-report/
+docs/
+AGENTS.md

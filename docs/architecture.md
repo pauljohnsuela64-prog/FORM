@@ -1,25 +1,22 @@
-# Proposed architecture | Phase 00
-## Decisions
-| Tool | Decision and cost |
-|---|---|
-| Vite | Select for local development and static multi-page builds. Check runtime compatibility at setup. |
-| TypeScript | Select strict checking for content records and relationships. Run a separate type check and validate unique slugs and references at build time. |
-| React | Use for shared templates and stateful controls. Render HTML at build time and hydrate only interactive regions, meaning only controls needing behavior load React in the browser. Compare against plain DOM controls in Phase 02 if hydration exceeds budget. |
-| GSAP + ScrollTrigger | Conditional choice for one coordinated scroll scene. Load together on eligible pages after demonstrating a CSS limitation and checking current license. No global animation engine required for static pages. |
-| Lenis | Omit. Native scrolling keeps anchor, keyboard and history handling simple. |
-| Motion | Omit. CSS covers control feedback and a second timeline system would duplicate work. |
-| Three.js | Omit. SVG and aligned images meet the plan and comparison needs without a 3D asset pipeline or GPU scene. |
+# FORM architecture · v1.0.0 release candidate
+
+React renders typed templates to static HTML in scripts/build.tsx. Vite bundles CSS and the small TypeScript entry in src/client.ts. Enhancements attach to existing HTML and clean up on pagehide. Restored pages remount on pageshow. The build checks content relationships and byte budgets before acceptance. Node 24 is required only for builds and tooling.
 
 ## Boundaries
 Local typed content -> build check -> shared layouts -> static HTML per URL. Use a small Vite build step with React static rendering for project paths. Test direct loads on a static server. No client router, CMS, database or paid integration. Keep content separate from presentation and motion. Use real anchors and query parameters for filter history.
 
 - /, /architecture/, /interiors/, /projects/{slug}/, /studio/, /services/, /team/, /inquiry/. A shared project template reads title, year, approved location, disciplines, sector, design brief, response, plates, optional spaces, plans and pairs. Never show empty controls.
-- Media component outputs responsive AVIF/WebP and fallback, intrinsic dimensions, focal crops and credit. Prioritize only the first meaningful image. Defer below-fold images. No autoplay video.
+- Responsive WebP sources use local size variants, CSS crops, alt text and credit. Prioritize only the first meaningful image. Defer below-fold images. No autoplay video.
 - Plan uses SVG plus an ordered room list linking to the same headings. Comparison uses a labeled native range and Before/After buttons. Without scripts show both captioned plates.
 - Phase 10 uses a local consultation demonstration. A single static questionnaire keeps sample answers in native controls. TypeScript validates, prepares a selectable plain-text draft, switches panels and clears answers. No recipient, email app, submission, appointment, URL encoding, logs or persistent storage. The owner has not authorized delivery. See [Phase 10](phase-10.md).
 
 ## Motion contract
-CSS first. 160–220 ms focus-adjacent feedback with immediate visible focus, 450–700 ms reveals over 12–24 px. Keep first paint visible. Prototype a matched doorway transition using two bounded layers, transform and opacity. Map scroll distance to progress with [ScrollTrigger](https://gsap.com/docs/v3/Plugins/ScrollTrigger/) only on wide screens with motion allowed. Limit pinning to one viewport, never trap scroll. Use [matchMedia](https://gsap.com/docs/v3/GSAP/gsap.matchMedia()/) to revert on breakpoint changes. Refresh after layout settles. Dispose listeners and timelines on teardown. Test fast reverse scrolling and restored history. Optional cross-document view transitions must fall back to normal navigation. Reduced motion removes pins, scrub, parallax and route animation. No loader or required choreography.
+
+Native anchors own navigation and history. A 560 ms CSS doorway and optional cross-document View Transitions preserve visible content when interrupted. Supported view timelines drive transforms inside cropped frames. Reduced motion removes decorative movement. No hydration, scroll hijacking, GSAP runtime or animation loop. A pageswap handler handles the outgoing InvalidStateError seen when Firefox hides a page. Other errors propagate.
+
+## Hosting boundary
+
+The build produces 13 route index documents plus a noindex 404 page. The verified Vercel production mode emits canonical, social, sitemap and JSON-LD fields. The default mode protects previews. A reserved, local-only fixture exercises the production markup. See [deployment configuration](hosting.md) and [SEO](seo-audit.md). The front end contains no delivery endpoint, analytics SDK or secret.
 
 ## Budgets per initial route
 Cold mobile transfer through first viewport <= 1 MB including hero <= 350 KB (desktop hero <= 600 KB), compressed JS <= 120 KB including active enhancements, CSS <= 35 KB, fonts <= 100 KB. Prefer system faces if necessary. Measure production network bytes with cache off. Target 60 fps at 60 Hz, inspect a 10 s scroll trace for repeated frames over 16.7 ms and animation tasks over 50 ms. Cut effects first.

@@ -21,7 +21,6 @@
   .neighbors a[rel=prev]:is(:hover,:focus-visible) .label { translate: 5px 0 }
 
   /* The browser owns history and interruption. Only the incoming snapshot opens. */
-  @view-transition { navigation: auto }
   ::view-transition-group(root) { animation-duration: var(--motion-reveal) }
   ::view-transition-old(root) {
     animation: recede var(--motion-reveal) var(--motion-ease) both;
